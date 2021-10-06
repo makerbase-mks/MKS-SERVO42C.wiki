@@ -11,3 +11,5 @@
 7. Support motors with 0.9 degree or 1.8 degree .
 8. Maximum speed 1000RPM.
 9. With ustart interface,you can connect the comupter by serial port,for parameter adjustment and query. 
+# Part 2 Install the motor
+## 2.1 Hardware list
