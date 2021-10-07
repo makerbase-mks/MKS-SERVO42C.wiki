@@ -126,3 +126,16 @@ The hardware list is shown in the figure below.
    Set the operating current in CR_OPEN mode. 
    Note: The CR_vFOC and CR_UART mode will automatically adjust the current according to the load.
    (Default: 1200)
+
+<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/MA.png" width="600" height="600" />
+
+5.MStep 
+   Set subdivisions.
+
+   Supports subdivision from 1 to 256. 
+
+   (Default: 16)
+
+   subdivisions 1, 2, 4, 8, 16, 32, 64, 128, and 256 can be set on the screen.
+
+   Other subdivisions such as 67 subdivisions need to be set by sending commands through the serial port.Please refer to the section‘Serial communication’.
