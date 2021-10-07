@@ -1,7 +1,7 @@
 # Welcome to the MKS-SERVO42C wiki!
 # breif introduction. 
 
-` 1. Easy to install and wire.
+1. Easy to install and wire.
 2. Position/speed/ torque  closed-loop , it can run at high speed without losing step.
 3. Field-Oriented Control , low noise ,low vibration and Low calorific.
 4. 4 Half bridge driver with 8 MOSFET, high operating efficiency.
@@ -9,7 +9,24 @@
 6. Support 1-256 subdivision, odd subdivision (such as 11 subdivision) is also available.
 7. Support motors with 0.9 degree or 1.8 degree.
 8. Maximum speed 1000RPM.
-9. With usart interface，you can connect the computer by serial port ,for parameter adjustment and query.`
+9. With usart interface，you can connect the computer by serial port ,for parameter adjustment and query.
 
 # Contents
-## Manual (1) Install the motor
+* Install the motor
+  * [Product introduction](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor--Manual%EF%BC%881%EF%BC%89-Install-the-motor#part-1-product-introduction)
+  * [Install the motor](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor--Manual%EF%BC%881%EF%BC%89-Install-the-motor#part-2-install-the-motor)
+  * [Modules wiring description](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor--Manual%EF%BC%881%EF%BC%89-Install-the-motor#part-3-modules-wiring-description)
+* Menu 
+  * Hardware 
+  * Menu instruction
+  * Error list 
+  * Calibration and run the motor
+* Serial communication
+  * Hardware 
+  * Software preparation
+  * Serial communication format
+  * Serial communication command description
+* Video Tutorials
+* FAQ
+
+ 
