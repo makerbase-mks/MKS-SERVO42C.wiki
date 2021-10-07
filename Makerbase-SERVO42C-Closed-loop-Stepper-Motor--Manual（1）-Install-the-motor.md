@@ -72,6 +72,7 @@ If the motor phase is wrong，The screen will always show “Phase Line Error！
 6. The motor has been installed, as shown below.
 
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/Install%20the%20motor.png)
+
 # Part 3 Modules wiring description
 ## 3.1 3Dprinter/engraving machine wiring
 Pay attention to the direction of the adapater board（The EN pin of the adapater board is aligned with the EN pin of the MKS GEN_L board,then plug it in）
