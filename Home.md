@@ -1,4 +1,5 @@
 # Welcome to the MKS-SERVO42C wiki!
+We have three 
 # Brief introduction. 
 
 1. Easy to install and wire.
