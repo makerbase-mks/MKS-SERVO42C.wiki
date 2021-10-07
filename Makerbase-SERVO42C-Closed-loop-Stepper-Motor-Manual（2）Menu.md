@@ -48,6 +48,7 @@ The hardware list is shown in the figure below.
 1.If an error message is show，please refer to part 3“err list”to fixed.
 
 2.When the motor is calibrating ,it will turn round step by step，then invert a round step by step ,the screen will show‘Cal...’.It will take a minute.（If the motor jitter during calibration，It indicates that the wiring sequence is incorrect. Please adjust the wiring to fix it.）
+
 <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Calibration.png" width="600" height="600" />
 
 ## 2.2 The desciption of parameter
@@ -118,3 +119,10 @@ The hardware list is shown in the figure below.
   CR_UART ：Serial mode, you can run the motor by serial commands with usart.
 
   (Default: CR_vFOC)
+
+<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Mode.png" width="600" height="600" />
+
+4.Ma 
+   Set the operating current in CR_OPEN mode. 
+   Note: The CR_vFOC and CR_UART mode will automatically adjust the current according to the load.
+   (Default: 1200)
