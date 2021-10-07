@@ -14,7 +14,7 @@
 # Contents
 * Hardware description
   * Wiring Pinout and Size
-  * Comparison 42C and 42B\
+  * Comparison 42C and 42B
 * Firmware
 * Install the motor
   * [Product introduction](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor--Manual%EF%BC%881%EF%BC%89-Install-the-motor#part-1-product-introduction)
