@@ -10,5 +10,4 @@
 9. With usart interface，you can connect the computer by serial port ,for parameter adjustment and query.
 
 # Contents
-## Manual(1) Install the motor
 
