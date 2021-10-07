@@ -8,3 +8,9 @@
 7. Support motors with 0.9 degree or 1.8 degree .
 8. Maximum speed 1000RPM.
 9. With usart interface，you can connect the computer by serial port ,for parameter adjustment and query.
+
+***
+
+# Contents
+##Manual(1) Install the motor
+Part 1 Product introduction
