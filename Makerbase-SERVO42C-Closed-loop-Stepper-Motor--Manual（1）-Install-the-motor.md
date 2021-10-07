@@ -13,3 +13,16 @@
 9. With ustart interface,you can connect the comupter by serial port,for parameter adjustment and query. 
 # Part 2 Install the motor
 ## 2.1 Hardware list
+| MKS SERVO42C PCBA | 1      |
+|:--------:| -------------:|
+| Adapter board (MKS APT) | 1      |
+| Hexagon socket screw | 4      |
+| ABS gasket| 4      |
+| 6*2.5 Radial Magnet | 1      |
+| Allen wrench – M3 | 1      |
+| 6pin Data Cable | 1      |
+| 4pin Motor Cable | 1      |
+| NEMA17 stepper motor | 1      |
+
+The hardware list is shown in the figure below. 
+
