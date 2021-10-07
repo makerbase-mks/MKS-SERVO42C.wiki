@@ -1,5 +1,5 @@
 # Welcome to the MKS-SERVO42C wiki!
-# breif introduction. 
+# Breif introduction. 
 
 1. Easy to install and wire.
 2. Position/speed/ torque  closed-loop , it can run at high speed without losing step.
