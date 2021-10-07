@@ -14,7 +14,7 @@
 # Part 2 Install the motor
 ## 2.1 Hardware list
 | MKS SERVO42C PCBA | 1      |
-|:--------:| -------------:|
+|--------| -------------|
 | Adapter board (MKS APT) | 1      |
 | Hexagon socket screw | 4      |
 | ABS gasket| 4      |
