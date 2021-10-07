@@ -37,3 +37,10 @@ Important note:  please confirm the phase A and phase B of the motor by a multim
 
 ![](MKS-SERVO42C/image/B+ B-)
 
+If the motor phase is wrong，The screen will always show “Phase Line Error！”, please power off and adjust the motor wiring sequence（A+ A- B+ B-）.
+]
+2.if the sequence of your motor is different from the 4pin motor cable, please adjust it by yourself. Motor cable wiring sequence adjustment method：
+
+①　Poking the end of the stub 6P with toothpicks/tweezers.
+②　Plugging it back in according to the other motor line sequence in        the picture.
+
