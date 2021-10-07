@@ -26,3 +26,14 @@
 
 The hardware list is shown in the figure below. 
 
+![](MKS-SERVO42C/image/Hardware list)
+
+## 2.2 Phase line
+1.  The resistance of the motor phase A (A+/A-) is about 5.0Ω.
+    The resistance of the motor phase B (B+/B-) is about 5.0Ω.
+Important note:  please confirm the phase A and phase B of the motor by a multimeter , as shown below.
+
+![](MKS-SERVO42C/image/A+ A-)
+
+![](MKS-SERVO42C/image/B+ B-)
+
