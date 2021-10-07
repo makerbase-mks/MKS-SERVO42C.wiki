@@ -48,4 +48,40 @@ If the motor phase is wrong，The screen will always show “Phase Line Error！
 ②　Plugging it back in according to the other motor line sequence in the picture.
 
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/Motor%20line%20sequence.png)
+## 2.3 Install the motor 
+1.Fix the magnet：
+
+①glue：3M glue (preferred), 502 glue, etc. 
+
+②The magnet should stick to the middle of the motor shaft as near as possible, the magnet shoule be laid flat.
+
+③Make sure the magnet is firmly attached.
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/Glue%20the%20magnet.png)
+
+2. Put the gasket on the screw holes：
+
+ The default size of the gasket is 3×7×2 mm.
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/Place%20the%20gasket.png)
+
+3. Fix the PCBA board
+4. Screw the screws
+(The length of screws is 40mm.)
+5. plug in the 4pin motor cable.
+6. The motor has been installed, as shown below.
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/Install%20the%20motor.png)
+# Part 3 Modules wiring description
+## 3.1 3Dprinter/engraving machine wiring
+Pay attention to the direction of the adapater board（The EN pin of the adapater board is aligned with the EN pin of the MKS GEN_L board,then plug it in）
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/3D%20printer%20and%20engraving%20machine%20wiring.png)
+## 3.2 STM32 board wiring
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/STM32%20board%20wiring.png)
+## 3.3 Arduino board wiring
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/Arduino%20board%20wiring.png)
+## 3.4 PLC wiring
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/PLC%20wiring.png)
+
+Now，“Makerbase SERVO42C Closed-loop Stepper Motor Manual（1）Install the motor” is over， Thanks！
 
