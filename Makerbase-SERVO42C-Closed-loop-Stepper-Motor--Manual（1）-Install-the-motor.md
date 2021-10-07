@@ -1,6 +1,6 @@
 # Part 1 Product introduction
 ## 1.1 Hardware interface description
-![](MKS-SERVO42C/image/Positive description)
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/Positive%20description.png)
 ## 1.2 Features
 1. Easy to install and wire.
 2. Position/speed/ torque  closed-loop , it can run at high speed without losing step.
@@ -26,21 +26,26 @@
 
 The hardware list is shown in the figure below. 
 
-![](MKS-SERVO42C/image/Hardware list)
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/Hardware%20list.png)
 
 ## 2.2 Phase line
-1.  The resistance of the motor phase A (A+/A-) is about 5.0Ω.
-    The resistance of the motor phase B (B+/B-) is about 5.0Ω.
+1.The resistance of the motor phase A (A+/A-) is about 5.0Ω.
+
+  The resistance of the motor phase B (B+/B-) is about 5.0Ω.
+
 Important note:  please confirm the phase A and phase B of the motor by a multimeter , as shown below.
 
-![](MKS-SERVO42C/image/A+ A-)
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/A%2B%20A-.png)
 
-![](MKS-SERVO42C/image/B+ B-)
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/B%2B%20B-.png)
 
 If the motor phase is wrong，The screen will always show “Phase Line Error！”, please power off and adjust the motor wiring sequence（A+ A- B+ B-）.
-]
+
 2.if the sequence of your motor is different from the 4pin motor cable, please adjust it by yourself. Motor cable wiring sequence adjustment method：
 
 ①　Poking the end of the stub 6P with toothpicks/tweezers.
-②　Plugging it back in according to the other motor line sequence in        the picture.
+
+②　Plugging it back in according to the other motor line sequence in the picture.
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/Motor%20line%20sequence.png)
 
