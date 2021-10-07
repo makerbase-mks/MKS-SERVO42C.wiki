@@ -1,4 +1,4 @@
-# breif introduction 
+`# breif introduction `
 1. Easy to install and wire.
 2. Position/speed/ torque  closed-loop , it can run at high speed without losing step.
 3. Field-Oriented Control , low noise ,low vibration and Low calorific.
