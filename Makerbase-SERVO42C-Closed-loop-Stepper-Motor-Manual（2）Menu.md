@@ -10,3 +10,30 @@
 |6| DC 12V-24V power supply |1|
 
 The hardware list is shown in the figure below. 
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Hardware%20list(2).png)
+
+## 1.2 Connection
+1. The phase of the stepper motor is A+, A-, B+, B-, as shown in the figure below.
+
+   Attention：If the line sequence is incorrect，The screen will always show “Phase Line Error！”. If this error occurs, please power off and adjust the motor line sequence（A+ A- B+ B-）.
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Connection.png)
+2. The adapter board is connected with the MKS Gen_L V1.x board, as shown in the figure below.
+
+   Pay attention to the direction of converter board（The EN pin of the adapter board is aligned with the EN pin of the MKS Gen_L V1.x board,then plug it in）
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/EN.png)
+
+3. The pin connection is shown in the following table.
+
+|Number| MKS SERVO42C_v1.0 | MKS Gen_L V1.x |
+|------------|--------------|--------------|
+|1| V+ | VIN |
+|2| Gnd | G |
+|3| Com | VCC |
+|4| En | EN |
+|5| Stp | STP |
+|6| Dir | DIR |
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/3D%20printer%20and%20engraving%20machine%20wiring.png)
+4.MKS Gen_L V1.x board is connected to 12V-24V DC power.
+
+5.The hardware connection is shown in the figure below.
