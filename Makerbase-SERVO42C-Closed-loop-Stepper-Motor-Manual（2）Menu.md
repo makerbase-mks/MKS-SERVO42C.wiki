@@ -341,7 +341,7 @@ Select Cal in the menu,wait 1-2minutes for calibration complete.
 
    STOP knob：Reset
 
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-1.png)
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-1.png)
 
 2. Press the big knob on screen mainbard to perform menu operations ,as shown in the figure below.
 
