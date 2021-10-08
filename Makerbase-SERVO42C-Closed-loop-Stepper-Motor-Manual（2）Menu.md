@@ -202,7 +202,7 @@ The hardware list is shown in the figure below.
 
     (Default: 38400)
 
-    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/38400.png" width="600" height="600" />
+   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/38400.png" width="600" height="600" />
 
 12. UartAddr :Set the ID of the motor for serial command.
 
@@ -236,7 +236,7 @@ The hardware list is shown in the figure below.
 
     (O_Mode must not be Disable)
 
-    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Set%200.png" width="600" height="600" />
+   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Set%200.png" width="600" height="600" />
 
 
 15. 0_Speed :Set the speed of go back to zero point.
@@ -273,7 +273,7 @@ The hardware list is shown in the figure below.
 
     Attention：This function is reserved, just set to‘Disable’
 
-    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/ACC.png" width="600" height="600" />
+   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/ACC.png" width="600" height="600" />
 
 18. Exit :Exit the parameter setting menu.
 
