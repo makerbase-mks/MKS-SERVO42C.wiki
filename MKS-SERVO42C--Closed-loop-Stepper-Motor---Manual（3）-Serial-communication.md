@@ -47,7 +47,7 @@ The serial communication wiring diagram is as shown in the figure below:
 3. The serial ID(ex) of the driver board is set on the UartAddr option.
   Default : e0
 
-<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0.png" width="600" height="600" />
+<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0.png" width="650" height="650" />
 
 4. For each command, do not send less or omit a parameter.
 
@@ -293,7 +293,7 @@ The serial communication wiring diagram is as shown in the figure below:
 
 3. Configure the serial port ID, as shown below.
 
-<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20serial%20ID.png" width="600" height="600" />
+<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20serial%20ID.png" width="650" height="650" />
 
 4. Configure the Uart Assistant
 
