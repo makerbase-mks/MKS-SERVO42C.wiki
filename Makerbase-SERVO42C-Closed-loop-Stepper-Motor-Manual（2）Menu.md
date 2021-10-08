@@ -387,13 +387,13 @@ Select Cal in the menu,wait 1-2minutes for calibration complete.
 
  <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-4.png" width="600" height="600" />
 
-6.Set 0_Dir to “CW”.
+6. Set 0_Dir to “CW”.
 
    Note: If 0_Mode is set to “NearMode”,and the screen show “Back to Origin Fail!!!”. Please set 0_Dir to “CCW”,and try it again.
 
-7.Power off the motor, rotate the motor away from the zero point.
+7. Power off the motor, rotate the motor away from the zero point.
 
-8.Power on, the motor will go back to the zero point.
+8. Power on, the motor will go back to the zero point.
 
 Thanks for reading!
 
