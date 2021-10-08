@@ -205,15 +205,21 @@ The hardware list is shown in the figure below.
 
 12. UartAddr :Set the ID of the motor for serial command.
    0xe0
+
    0xe1
+
    …
+
    0xe9
+
   (Default: 0xe0)
+
    Attention：If connected to multiple motors, the ID of each motor must be different.
 
 <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/UartAddr.png" width="600" height="600" />
 
 13.0_Mode :The motor will go back to zero point when power on.
+
    Disable ：do not go back to zero point.
 
    DirMode ：go back to zero point with direction of CW or CCW (the direction is set in O_Dir menu).
@@ -268,4 +274,93 @@ The hardware list is shown in the figure below.
 <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/ACC.png" width="600" height="600" />
 
 18. Exit :Exit the parameter setting menu.
+
+# Part 3 Error list
+* err1: “Not Cal”
+
+  the motor need to be calibrated. Click “Cal” for motor calibration.
+
+* err2 “Waiting V+ Power！”
+
+  the motor has not power on，please connect the V+ pin to power.
+
+* err3“Offset Current Error！”
+
+  reserved.
+
+* err4“Phase Line Error！”
+
+  if it keeps show “Phase Line Error”,please adjust the 4pin motor cable wiring sequence.
+
+* err5“Reverse Lookup Error！”
+
+  if it keeps show “Phase Line Error”,please adjust the 4pin motor cable wiring sequence.
+
+* err6 “Magnet Loss！ Enter..” 
+
+  please check the magnet is stuck in the middle of the motor shaft.
+
+* err7 “Magnet Error！ Enter..”
+
+  reserved.
+
+* err8 “Motor Type Error！”
+
+  Motor type (0.9°/1.8°) detects error.
+
+  Maybe the motor calibrated is on load, or the motor shaft was stuck with too much glue.
+  
+* err9 “Coming Back to Origin..” 
+
+  Just waiting for the motor go back to the zero point.
+
+* err10“Back to Origin Fail!!!”
+
+  Maybe the motor shaft is block when go back to zero point.
+ 
+* err11“Wrong Protect Enter..” 
+
+  the motor shaft is blocking. Please power off and check the load.
+
+# Part 4 Calibration and run the motor
+## 4.1 Calibrate the motor
+Select Cal in the menu,wait 1-2minutes for calibration complete.
+
+ <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/CAL.png" width="600" height="600" />
+
+## 4.2 Run the motor
+1. MKS Gen_L V1.x mainboard screen operation description：
+
+  Press the big knob：Enter settings/selection
+
+  Turn the big knob right：Option down
+
+  Turn the big knob left：Option up
+
+  STOP knob：Reset
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-1.png)
+
+2. Press the big knob on screen mainbard to perform menu operations ,as shown in the figure below.
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-2.png)
+
+3. Select“Motion”，as shown in the figure below.
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-3.png)
+
+4. Select“Move Axis”->“Move X”->“Move 10mm”，as shown in the figure below.
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-4.png)
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-4(2).png)
+
+5. Turn the big knob right,the position value increases and the motor rotates in the forward direction,as shown in the figure below.
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-5.png)
+
+6. Turn the big knob left,the position value decreases and the motor rotates in the reverse direction,as shown in the figure below.
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-6.png)
+
 
