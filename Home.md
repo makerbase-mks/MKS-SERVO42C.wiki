@@ -26,7 +26,7 @@ We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C
   * [STM32 board wiring](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Modules-wiring-description#2-stm32-board-wiring)
   * [Aduino board wiring](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Modules-wiring-description#3-arduino-board-wiring)
   * [PLC board wiring](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Modules-wiring-description#4-plc-wiring)
-  * [PLC board wiring](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Modules-wiring-description#4-plc-wiring)
+  * [Serial communication wiring](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Modules-wiring-description#5-serial-communication-wiring)
 * Menu 
   * [Menu instruction](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor-Manual%EF%BC%882%EF%BC%89Menu#part-2-menu-instruction)
   * [Error list](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor-Manual%EF%BC%882%EF%BC%89Menu#part-3-error-list)
