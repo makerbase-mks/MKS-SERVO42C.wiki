@@ -363,4 +363,44 @@ Select Cal in the menu,wait 1-2minutes for calibration complete.
 
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-6.png)
 
+# Part 5 Single-turn power-on and automatic return to zero
+The single-turn power-on automatic zero return operation needs to be in the closed-loop/serial port control mode to ensure that the closed-loop motor can be controlled and work normally.
 
+1. Before powering on, screw the motor shaft to the position that needs to be set as the origin by hand.
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-1.png)
+
+2. Set it to the closed-loop mode or serial port control mode.
+
+ <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-2.png" width="600" height="600" />
+
+3. Set the 0_Mode option of single-turn power-on automatic zero return mode.
+
+   Note: The direction mode is set here.
+
+ <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-3.png" width="600" height="600" />
+
+4. Set the speed gear of the 0_Speed option
+
+ <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-4.png" width="600" height="600" />
+
+5.Set the zero return direction gear of the 0_Dir option.
+
+Note:If the zero return mode of the 0_Mode option is selected as the nearest zero return, the 0_DIR option must select CW.
+
+ <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-5.png" width="600" height="600" />
+
+6. Then click Set 0 to set the current position as the zero point.
+
+<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-6.png" width="600" height="600" />
+
+7. For the final test, turn the motor shaft to another position by hand after power-off.
+
+8. Power on again, you can observe that the motor automatically returns to zero.
+
+Note: If the zero return speed or direction is not suitable, other gears can be selected in 0_Speed and 0_Dir respectively.
+
+
+Now,“Makerbase SERVO42C Closed-loop Manual（2）Menu ”is over.
+
+Welcome to Makerbase Github to discuss stepper motor driver issues
