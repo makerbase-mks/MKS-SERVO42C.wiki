@@ -280,7 +280,7 @@ The serial communication wiring diagram is as shown in the figure below:
 
 # Part 5 Run the motor with serial command
 
-##5.1 Configure the motor
+## 5.1 Configure the motor
 
 1. Select “CR_UART”mode in the menu,as shown below.
 
