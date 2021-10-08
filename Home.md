@@ -1,5 +1,5 @@
 # Welcome to the MKS-SERVO42C wiki!
-We have three 
+We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C is the latest product.
 # Brief introduction
 
 1. Easy to install and wire.
@@ -20,7 +20,7 @@ We have three
 * Install the motor
   * [Product introduction](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor--Manual%EF%BC%881%EF%BC%89-Install-the-motor#part-1-product-introduction)
   * [Install the motor](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor--Manual%EF%BC%881%EF%BC%89-Install-the-motor#part-2-install-the-motor)
-  * [Modules wiring description](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor--Manual%EF%BC%881%EF%BC%89-Install-the-motor#part-3-modules-wiring-description)
+* [Modules wiring description](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor--Manual%EF%BC%881%EF%BC%89-Install-the-motor#part-3-modules-wiring-description)
 * Menu 
   * Hardware 
   * Menu instruction
