@@ -26,7 +26,7 @@ The hardware list is shown in the figure below.
 |Number| MKS SERVO42C_v1.0 | MKS Gen_L V1.x |
 |------------|--------------|--------------|
 |1| V+ | VIN |
-|2| Gnd | Gnd |
+|2| Gnd | G |
 |3| Com | VCC |
 |4| En | EN |
 |5| Stp | STP |
