@@ -381,11 +381,11 @@ Select Cal in the menu,wait 1-2minutes for calibration complete.
 
 4. Set “Set 0” to set the zero point.
 
- <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-4.png" width="600" height="600" />
+ <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-6.png" width="600" height="600" />
 
 5. Set 0_Speed to “2”
 
- <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-5.png" width="600" height="600" />
+ <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-4.png" width="600" height="600" />
 
 6.Set 0_Dir to “CW”.
 
