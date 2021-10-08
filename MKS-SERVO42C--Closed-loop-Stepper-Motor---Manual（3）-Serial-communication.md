@@ -278,3 +278,53 @@ The serial communication wiring diagram is as shown in the figure below:
    Send 		e0 fd 32 0c 80		
 		
    return	e0 01  		(successful)
+
+# Part 5 Run the motor with serial command
+##5.1 Configure the motor
+1. Select “CR_UART”mode in the menu,as shown below.
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Select%20CR_UART%20mode.png)
+
+2. Configure the baudrate, as shown below.
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20baudrate.png)
+
+3. Configure the serial port ID, as shown below.
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20serial%20ID.png)
+
+4. Configure the Uart Assistant
+   Select the Channel; (such as COM5)
+   Select the Baudrate; (such as 38400, Must be equal to motor baudrate)
+   Recv Options: select “HEX”
+   Send Options: select “HEX”
+   As shown below:
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20Uart%20Assistant.png)
+
+## 5.2 Read the angle of the motor shaft
+
+   Send 	e0 36 
+   return E0 00 00 00 4C
+   As shown below:
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%2036.png)
+
+## 5.3 Run the motor forward/reverse
+
+   Send e0 f6 00
+   return E0 01
+   The motor rotates forward in speed 0.
+   As shown below:
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%2000.png)
+
+   Send e0 f6 80
+   return E0 01
+   The motor rotates reverse in speed 0.
+   As shown below:
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%2080.png)
+
+   Thanks for reading!
+   https://github.com/makerbase-mks/MKS-SERVO42C	
