@@ -15,7 +15,7 @@ We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C
 # Contents
 * Hardware description
   * Wiring Pinout and Size
-  * Comparison of 42C,42B and 42A
+  * [Comparison of 42C,42B and 42A](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Comparison-of-42C,42B-and-42A)
 * Firmware
 * Hardware 
 * Install the motor
