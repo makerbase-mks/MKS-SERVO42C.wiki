@@ -84,5 +84,6 @@ Pay attention to the direction of the adapater board（The EN pin of the adapate
 ## 3.4 PLC wiring
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/PLC%20wiring.png)
 
-Now，“Makerbase SERVO42C Closed-loop Stepper Motor Manual（1）Install the motor” is over， Thanks！
+Thanks for reading!
 
+https://github.com/makerbase-mks/MKS-SERVO42C
