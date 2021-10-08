@@ -141,7 +141,7 @@ The serial communication wiring diagram is as shown in the figure below:
 
 ## 4.2 Set subdivision command
 
-   command7: e0 84 xx  
+1. command7: e0 84 xx  
 
    Set subdivision from 1 to 256, the value will show in the screen of MStep option.For example:
 
