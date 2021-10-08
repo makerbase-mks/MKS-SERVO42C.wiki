@@ -216,9 +216,9 @@ The hardware list is shown in the figure below.
 
    (Default: 0xe0)
 
-    Attention：If connected to multiple motors, the ID of each motor must be different.
+   Attention：If connected to multiple motors, the ID of each motor must be different.
 
-<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/UartAddr.png" width="600" height="600" />
+   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/UartAddr.png" width="600" height="600" />
 
 13.0_Mode :The motor will go back to zero point when power on.
 
@@ -234,9 +234,9 @@ The hardware list is shown in the figure below.
 
 14. Set 0:Set the zero point for go back when power on.
 
-   (O_Mode must not be Disable)
+    (O_Mode must not be Disable)
 
-<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Set%200.png" width="600" height="600" />
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Set%200.png" width="600" height="600" />
 
 
 15. 0_Speed :Set the speed of go back to zero point.
@@ -273,7 +273,7 @@ The hardware list is shown in the figure below.
 
     Attention：This function is reserved, just set to‘Disable’
 
-<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/ACC.png" width="600" height="600" />
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/ACC.png" width="600" height="600" />
 
 18. Exit :Exit the parameter setting menu.
 
