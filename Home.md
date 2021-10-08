@@ -37,9 +37,9 @@ We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C
 
 * Serial communication
   * [Software preparation](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C--Closed-loop-Stepper-Motor---Manual%EF%BC%883%EF%BC%89-Serial-communication#part-2-software-preparation)
-  * [Serial communication format]（https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C--Closed-loop-Stepper-Motor---Manual%EF%BC%883%EF%BC%89-Serial-communication#42-set-subdivision-command）
-  * [Serial communication command description]（https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C--Closed-loop-Stepper-Motor---Manual%EF%BC%883%EF%BC%89-Serial-communication#43-serial-control-command）
-  * [Run the motor with serial command]（https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C--Closed-loop-Stepper-Motor---Manual%EF%BC%883%EF%BC%89-Serial-communication#part-5-run-the-motor-with-serial-command）
+  * [Serial communication format](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C--Closed-loop-Stepper-Motor---Manual%EF%BC%883%EF%BC%89-Serial-communication#42-set-subdivision-command)
+  * [Serial communication command description](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C--Closed-loop-Stepper-Motor---Manual%EF%BC%883%EF%BC%89-Serial-communication#43-serial-control-command)
+  * [Run the motor with serial command](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C--Closed-loop-Stepper-Motor---Manual%EF%BC%883%EF%BC%89-Serial-communication#part-5-run-the-motor-with-serial-command)
 * Video Tutorials
 * FAQ
 
