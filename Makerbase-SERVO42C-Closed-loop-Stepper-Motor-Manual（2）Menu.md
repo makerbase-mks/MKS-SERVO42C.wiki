@@ -333,15 +333,15 @@ Select Cal in the menu,wait 1-2minutes for calibration complete.
 ## 4.2 Run the motor
 1. MKS Gen_L V1.x mainboard screen operation description：
 
-  Press the big knob：Enter settings/selection
+   Press the big knob：Enter settings/selection
 
-  Turn the big knob right：Option down
+   Turn the big knob right：Option down
 
-  Turn the big knob left：Option up
+   Turn the big knob left：Option up
 
-  STOP knob：Reset
+   STOP knob：Reset
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-1.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-1.png)
 
 2. Press the big knob on screen mainbard to perform menu operations ,as shown in the figure below.
 
