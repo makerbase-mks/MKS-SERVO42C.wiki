@@ -42,12 +42,12 @@ The serial communication wiring diagram is as shown in the figure below:
 
 2. The serial communication baud rate of the driver board 38400 is set on the UartBaud option
 
-<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/38400.png" width="600" height="600" />
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/38400.png)
 
 3. The serial ID(ex) of the driver board is set on the UartAddr option.
   Default : e0
 
-<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0.png" width="600" height="600" />
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0.png)
 
 4. For each command, do not send less or omit a parameter.
 
