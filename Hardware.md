@@ -1,4 +1,4 @@
-# 1 Install closed-loop PCBA
+# 1 Install PCBA
 | MKS SERVO42C PCBA | 1      |
 |--------| -------------|
 | Adapter board (MKS APT) | 1      |
