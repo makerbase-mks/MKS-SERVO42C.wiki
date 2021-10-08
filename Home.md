@@ -33,7 +33,7 @@ We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C
   * [Menu instruction](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor-Manual%EF%BC%882%EF%BC%89Menu#part-2-menu-instruction)
   * [Error list](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor-Manual%EF%BC%882%EF%BC%89Menu#part-3-error-list)
   * [Calibration and run the motor](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor-Manual%EF%BC%882%EF%BC%89Menu#part-4-calibration-and-run-the-motor)
-  * [Single-turn power-on and automatic return to zero](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor-Manual%EF%BC%882%EF%BC%89Menu#part-5-single-turn-power-on-and-automatic-return-to-zero)
+  * [Automatic go back to zero point](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor-Manual%EF%BC%882%EF%BC%89Menu#part-5-automatic-go-back-to-zero-point)
 
 * Serial communication
   * [Software preparation](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C--Closed-loop-Stepper-Motor---Manual%EF%BC%883%EF%BC%89-Serial-communication#part-2-software-preparation)
