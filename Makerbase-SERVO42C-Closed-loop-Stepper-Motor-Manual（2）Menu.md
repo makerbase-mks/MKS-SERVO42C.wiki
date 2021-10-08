@@ -365,44 +365,36 @@ Select Cal in the menu,wait 1-2minutes for calibration complete.
 
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-6.png)
 
-# Part 5 Single-turn power-on and automatic return to zero
-The single-turn power-on automatic zero return operation needs to be in the closed-loop/serial port control mode to ensure that the closed-loop motor can be controlled and work normally.
+# Part 5 Automatic go back to zero point
 
-1. Before powering on, screw the motor shaft to the position that needs to be set as the origin by hand.
+  This function must be run in CR_vFOC or CR_UART mode.
+
+1.Power off the motor, rotate the motor to the zero point.
 
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-1.png)
 
-2. Set it to the closed-loop mode or serial port control mode.
+2. Power on the motor.
 
- <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-2.png" width="600" height="600" />
-
-3. Set the 0_Mode option of single-turn power-on automatic zero return mode.
-
-   Note: The direction mode is set here.
+3. Set 0_Mode to “DirMode”.
 
  <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-3.png" width="600" height="600" />
 
-4. Set the speed gear of the 0_Speed option
+4. Set “Set 0” to set the zero point.
 
  <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-4.png" width="600" height="600" />
 
-5.Set the zero return direction gear of the 0_Dir option.
-
-Note:If the zero return mode of the 0_Mode option is selected as the nearest zero return, the 0_DIR option must select CW.
+5. Set 0_Speed to “2”
 
  <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-5.png" width="600" height="600" />
 
-6. Then click Set 0 to set the current position as the zero point.
+6.Set 0_Dir to “CW”.
 
-<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/5-6.png" width="600" height="600" />
+   Note: If 0_Mode is set to “NearMode”,and the screen show “Back to Origin Fail!!!”. Please set 0_Dir to “CCW”,and try it again.
 
-7. For the final test, turn the motor shaft to another position by hand after power-off.
+7.Power off the motor, rotate the motor away from the zero point.
 
-8. Power on again, you can observe that the motor automatically returns to zero.
+8.Power on, the motor will go back to the zero point.
 
-Note: If the zero return speed or direction is not suitable, other gears can be selected in 0_Speed and 0_Dir respectively.
+Thanks for reading!
 
-
-Now,“Makerbase SERVO42C Closed-loop Manual（2）Menu ”is over.
-
-Welcome to Makerbase Github to discuss stepper motor driver issues
+https://github.com/makerbase-mks/MKS-SERVO42C
