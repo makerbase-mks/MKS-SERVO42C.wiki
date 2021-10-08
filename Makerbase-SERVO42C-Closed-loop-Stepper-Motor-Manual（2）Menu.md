@@ -108,13 +108,13 @@ The hardware list is shown in the figure below.
 
 3. Mode:Control mode selection.
 
-  CR_OPEN ：Open loop control mode, the motor run without encoder.
+   CR_OPEN ：Open loop control mode, the motor run without encoder.
 
-  CR_vFOC ：pulse(Stp,Dir) input mode.
+   CR_vFOC ：pulse(Stp,Dir) input mode.
 
-  CR_UART ：Serial mode, you can run the motor by serial commands with usart.
+   CR_UART ：Serial mode, you can run the motor by serial commands with usart.
 
-  (Default: CR_vFOC)
+   (Default: CR_vFOC)
 
    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Mode.png" width="600" height="600" />
 
