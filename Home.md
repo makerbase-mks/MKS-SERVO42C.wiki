@@ -36,9 +36,10 @@ We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C
   * [Single-turn power-on and automatic return to zero](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor-Manual%EF%BC%882%EF%BC%89Menu#part-5-single-turn-power-on-and-automatic-return-to-zero)
 
 * Serial communication
-  * Software preparation
-  * Serial communication format
-  * Serial communication command description
+  * [Software preparation]https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C--Closed-loop-Stepper-Motor---Manual%EF%BC%883%EF%BC%89-Serial-communication#part-2-software-preparation
+  * [Serial communication format]https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C--Closed-loop-Stepper-Motor---Manual%EF%BC%883%EF%BC%89-Serial-communication#42-set-subdivision-command
+  * [Serial communication command description]https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C--Closed-loop-Stepper-Motor---Manual%EF%BC%883%EF%BC%89-Serial-communication#43-serial-control-command
+  * [Run the motor with serial command]https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C--Closed-loop-Stepper-Motor---Manual%EF%BC%883%EF%BC%89-Serial-communication#part-5-run-the-motor-with-serial-command
 * Video Tutorials
 * FAQ
 
