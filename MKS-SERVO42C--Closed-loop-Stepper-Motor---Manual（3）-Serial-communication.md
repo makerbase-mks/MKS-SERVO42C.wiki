@@ -274,7 +274,7 @@ The serial communication wiring diagram is as shown in the figure below:
 
    Example:
 
-   Send 		e0 fd 32 0c 80		
+   Send 	e0 fd 32 0c 80		
 		
    return	e0 01  		(successful)
 
@@ -312,7 +312,7 @@ The serial communication wiring diagram is as shown in the figure below:
 
    Send 	e0 36 
 
-   return E0 00 00 00 4C
+   return       E0 00 00 00 4C
 
    As shown below:
 
@@ -320,9 +320,9 @@ The serial communication wiring diagram is as shown in the figure below:
 
 ## 5.3 Run the motor forward/reverse
 
-   Send e0 f6 00
+   Send      e0 f6 00
 
-   return E0 01
+   return    E0 01
 
    The motor rotates forward in speed 0.
 
@@ -330,9 +330,9 @@ The serial communication wiring diagram is as shown in the figure below:
 
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%2000.png)
 
-   Send e0 f6 80
+   Send       e0 f6 80
 
-   return E0 01
+   return     E0 01
 
    The motor rotates reverse in speed 0.
 
