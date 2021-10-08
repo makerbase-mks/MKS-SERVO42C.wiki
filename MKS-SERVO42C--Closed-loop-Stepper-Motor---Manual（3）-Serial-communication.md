@@ -121,9 +121,9 @@ The serial communication wiring diagram is as shown in the figure below:
 
    Example:
 
- Send 		e0 3a
+   Send 		e0 3a
 
- return	e0 01  		(enable)
+   return	e0 01  		(enable)
 
 6. command6: e0 3e  
 
