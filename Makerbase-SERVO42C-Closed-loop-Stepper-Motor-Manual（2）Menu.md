@@ -181,41 +181,42 @@ The hardware list is shown in the figure below.
 
 10. MPlyer :Set internal 256 subdivision.
 
-   (Default: Enable)
+    (Default: Enable)
 
-   Attention: After this option is Enabled, it automatically enable internal 256 subdivision, it can reduce the vibration and noise of the motor at low speed.
+    Attention: After this option is Enabled, it automatically enable internal 256 subdivision, it can reduce the vibration and noise of the motor at low speed.
 
    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/MPlyer.png" width="600" height="600" />
 
 11. UartBaud ：Set the baud rate of usart serial.
-   9600，
+    9600，
 
-   19200，
+    19200，
 
-   25000，
+    25000，
 
-   38400，
+    38400，
 
-   57600，
+    57600，
 
-   115200.
+    115200.
 
-   (Default: 38400)
+    (Default: 38400)
 
-   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/38400.png" width="600" height="600" />
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/38400.png" width="600" height="600" />
 
 12. UartAddr :Set the ID of the motor for serial command.
-   0xe0
 
-   0xe1
+    0xe0
 
-   …
+    0xe1
 
-   0xe9
+    …
 
-  (Default: 0xe0)
+    0xe9
 
-   Attention：If connected to multiple motors, the ID of each motor must be different.
+   (Default: 0xe0)
+
+    Attention：If connected to multiple motors, the ID of each motor must be different.
 
 <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/UartAddr.png" width="600" height="600" />
 
@@ -240,37 +241,37 @@ The hardware list is shown in the figure below.
 
 15. 0_Speed :Set the speed of go back to zero point.
 
-   0 ： fastest.
+    0 ： fastest.
 
-   ...
+    ...
 
-   4 ： slowest.
+    4 ： slowest.
 
 <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/0_Speed.png" width="600" height="600" />
 
 16. 0_Dir :Set the direction of go back to zero point.
 
-   CW ：Clockwise.
+    CW ：Clockwise.
 
-   CCW ：Counterclockwise.
+    CCW ：Counterclockwise.
 
-   (Default: CW)
+    (Default: CW)
 
 <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/0_Dir.png" width="600" height="600" />
 
 17. ACC:Set the acceleration of the motor.
 
-   Disable
+    Disable
 
-   286
+    286
 
-   …
+    …
 
-   1042
+    1042
 
-   (Default: Disable)
+    (Default: Disable)
 
-   Attention：This function is reserved, just set to‘Disable’
+    Attention：This function is reserved, just set to‘Disable’
 
 <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/ACC.png" width="600" height="600" />
 
