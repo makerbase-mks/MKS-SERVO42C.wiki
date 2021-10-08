@@ -14,7 +14,7 @@ The hardware list is shown in the figure below.
 
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/Hardware%20list.png)
 
-# 2 Menu
+# 2 Control
 |Number| Name | Quantity |
 |------------|--------------------|--------------------|
 |1| MKS SERVO42C V1.0(include motor) |1|
