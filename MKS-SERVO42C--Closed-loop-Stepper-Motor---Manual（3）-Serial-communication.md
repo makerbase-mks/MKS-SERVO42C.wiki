@@ -104,7 +104,7 @@ The serial communication wiring diagram is as shown in the figure below:
 
    Return e0 and the error(int16_t).
 
-   The error is the difference between the angle you want to control minus the real-time angle of the motor, 0~FFFF corresponds to 0~360°, for example, when the angle error is 1°, the return error is 65536/360= 182.444, and so on.
+   The error is the difference between the angle you want to control minus the real-time angle of the motor, 0-FFFF corresponds to 0~360°, for example, when the angle error is 1°, the return error is 65536/360= 182.444, and so on.
 
    Example:
 
@@ -114,13 +114,13 @@ The serial communication wiring diagram is as shown in the figure below:
  
 5. command5: e0 3a  
 
-	read the En pins status.
+   read the En pins status.
 
-Return e0 and the status (uint8_t).
+   Return e0 and the status (uint8_t).
 
-	Status: 01-enable;02-disable;00-error
+   Status: 01-enable;02-disable;00-error
 
-Example:
+   Example:
 
  Send 		e0 3a
 
