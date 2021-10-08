@@ -1,4 +1,4 @@
-** Hardware description
+* Hardware description
   * Wiring Pinout and Size
   * [Comparison of 42C,42B and 42A](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Comparison-of-42C,42B-and-42A)
 * Firmware
