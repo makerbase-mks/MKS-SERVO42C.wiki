@@ -1,4 +1,4 @@
-# 1 Install the motor
+# 1 Install closed-loop PCBA
 | MKS SERVO42C PCBA | 1      |
 |--------| -------------|
 | Adapter board (MKS APT) | 1      |
