@@ -142,27 +142,27 @@ The serial communication wiring diagram is as shown in the figure below:
 
 ## 4.2 Set subdivision command
 
-    command7: e0 84 xx  
+   command7: e0 84 xx  
 
-    Set subdivision from 1 to 256, the value will show in the screen of MStep option.For example:
+   Set subdivision from 1 to 256, the value will show in the screen of MStep option.For example:
 
-    Send “e0 84 07”，set 7 subdivision
+   Send “e0 84 07”，set 7 subdivision
 
-    Send “e0 84 4e”，set 78 subdivision
+   Send “e0 84 4e”，set 78 subdivision
  
-    Send “e0 84 00”，set 256 subdivision
+   Send “e0 84 00”，set 256 subdivision
 
-    And so on...
+   And so on...
 
-    Return e0 and the result (uint8_t).
+   Return e0 and the result (uint8_t).
 
-    result: 01- successful; 00- Failure
+   result: 01- successful; 00- Failure
 
-    Example:
+   Example:
 
-    Send 	e0 84 1a	(26 subdivision)
+   Send 	e0 84 1a	(26 subdivision)
 
-    return	e0 01  		(successful)
+   return	e0 01  		(successful)
 
 ## 4.3 Serial control command
 
