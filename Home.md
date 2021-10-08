@@ -19,7 +19,7 @@ We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C
 * Firmware
 * Hardware 
   * [Install closed-loop PCBA](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Hardware#1-install-the-motor)
-  * [Control](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Hardware#2-menu)
+  * [Control](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Hardware#2-control)
   * [Serial communication](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Hardware#3-serial-communication)
 * Install the motor
   * [Product introduction](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Makerbase-SERVO42C-Closed-loop-Stepper-Motor--Manual%EF%BC%881%EF%BC%89-Install-the-motor#part-1-product-introduction)
