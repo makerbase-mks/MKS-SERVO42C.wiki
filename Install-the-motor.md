@@ -1,5 +1,5 @@
 Install the motor
-## 2.1 Hardware list
+#1 Hardware list
 | MKS SERVO42C PCBA | 1      |
 |--------| -------------|
 | Adapter board (MKS APT) | 1      |
@@ -15,7 +15,7 @@ The hardware list is shown in the figure below.
 
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/Hardware%20list.png)
 
-## 2.2 Phase line
+# 2 Phase line
 1.The resistance of the motor phase A (A+/A-) is about 5.0Ω.
 
   The resistance of the motor phase B (B+/B-) is about 5.0Ω.
@@ -35,7 +35,7 @@ If the motor phase is wrong，The screen will always show “Phase Line Error！
 ②　Plugging it back in according to the other motor line sequence in the picture.
 
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/Motor%20line%20sequence.png)
-## 2.3 Install the motor 
+# 3 Install the motor 
 1.Fix the magnet：
 
 ①glue：3M glue (preferred), 502 glue, etc. 
