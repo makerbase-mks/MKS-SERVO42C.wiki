@@ -1,4 +1,4 @@
-# Hardware interface description
+# Wiring Pinout
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/Positive%20description.png)
 
 # positive side
