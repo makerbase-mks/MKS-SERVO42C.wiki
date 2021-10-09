@@ -5,7 +5,7 @@
 
 The hardware list is shown in the figure below. 
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/Hardware%20list.png)
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/Hardware%20list.png)
 
 # Phase line
 1.The resistance of the motor phase A (A+/A-) is about 5.0Ω.
