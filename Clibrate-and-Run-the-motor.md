@@ -1,7 +1,9 @@
-  Select Cal in the menu,wait 1-2minutes for calibration complete.
+# Clibrate the motor
+ Select Cal in the menu,wait 1-2minutes for calibration complete.
 
  <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/CAL.png" width="600" height="600" />
 
+# Run the motor
 1. MKS Gen_L V1.x mainboard screen operation description：
 
    Press the big knob：Enter settings/selection
