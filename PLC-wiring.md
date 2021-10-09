@@ -1,0 +1,1 @@
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/PLC%20wiring.png)
