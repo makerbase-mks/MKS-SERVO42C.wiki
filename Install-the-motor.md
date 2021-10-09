@@ -1,6 +1,5 @@
 # Hardware list
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/MKS%20SERVO42C%20PCBA.png)
 <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/MKS%20SERVO42C%20PCBA.png" width="900" height="600" />
 
 
