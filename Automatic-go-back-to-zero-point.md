@@ -20,7 +20,11 @@
 
 6. Set 0_Dir to “CW”.
 
+ <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Dir.png" width="600" height="600" />
+
    Note: If 0_Mode is set to “NearMode”,and the screen show “Back to Origin Fail!!!”. Please set 0_Dir to “CCW”,and try it again.
+
+ <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Zero-return%20error.jpg" width="600" height="600" />
 
 7. Power off the motor, rotate the motor away from the zero point.
 
