@@ -1,6 +1,8 @@
 # Clibrate the motor
  Select Cal in the menu,wait 1-2minutes for calibration complete.
 
+ Note:The motor does not carry a load.
+
  <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/CAL.png" width="600" height="600" />
 
 # Run the motor
