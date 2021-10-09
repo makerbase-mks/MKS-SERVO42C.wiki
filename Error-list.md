@@ -38,7 +38,7 @@
 
 * err10“Back to Origin Fail!!!”
 
-  Maybe the motor shaft is block when go back to zero point.
+  Maybe the motor shaft is block when go back to zero point .Or 0_Mode is set to “NearMode”,and the screen show “Back to Origin Fail!!!”.,please set 0_Dir to “CCW”,and try it again.
  
 * err11“Wrong Protect Enter..” 
 
