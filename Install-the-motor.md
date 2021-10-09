@@ -1,14 +1,6 @@
 # Hardware list
-| MKS SERVO42C PCBA | 1      |
-|--------| -------------|
-| Adapter board (MKS APT) | 1      |
-| Hexagon socket screw | 4      |
-| ABS gasket| 4      |
-| 6*2.5 Radial Magnet | 1      |
-| Allen wrench – M3 | 1      |
-| 6pin Data Cable | 1      |
-| 4pin Motor Cable | 1      |
-| NEMA17 stepper motor | 1      |
+
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/MKS%20SERVO42C%20PCBA.png)
 
 The hardware list is shown in the figure below. 
 
