@@ -30,15 +30,16 @@ If the motor phase is wrong，The screen will always show “Phase Line Error！
 # Install the motor 
 1.Fix the magnet：
 
-①glue：3M glue (preferred), 502 glue, etc. 
+  ①glue：3M glue (preferred), 502 glue, etc. 
 
-②The magnet should stick to the middle of the motor shaft as near as possible, the magnet shoule be laid flat.
+  ②The magnet should stick to the middle of the motor shaft as near as possible, the magnet shoule be laid flat.
 
-③Make sure the magnet is firmly attached.
+  ③Make sure the magnet is firmly attached.
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/Glue%20the%20magnet.png)
+  ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/Glue%20the%20magnet.png)
 
-2. Put the gasket on the screw holes：
+2. Put the gasket on the screw holes.
+
    The default size of the gasket is 3×7×2 mm.
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/Place%20the%20gasket.png)
 
