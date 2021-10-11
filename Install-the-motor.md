@@ -39,10 +39,8 @@ If the motor phase is wrong，The screen will always show “Phase Line Error！
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/Glue%20the%20magnet.png)
 
 2. Put the gasket on the screw holes：
-
- The default size of the gasket is 3×7×2 mm.
-
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/Place%20the%20gasket.png)
+   The default size of the gasket is 3×7×2 mm.
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/Place%20the%20gasket.png)
 
 3. Fix the PCBA board
 
