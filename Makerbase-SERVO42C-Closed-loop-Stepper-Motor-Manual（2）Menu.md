@@ -16,6 +16,7 @@ The hardware list is shown in the figure below.
 
    Attention：If the line sequence is incorrect，The screen will always show “Phase Line Error！”. If this error occurs, please power off and adjust the motor line sequence（A+ A- B+ B-）.
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Connection.png)
+
 2. The adapter board is connected with the MKS Gen_L V1.x board, as shown in the figure below.
 
    Pay attention to the direction of converter board（The EN pin of the adapter board is aligned with the EN pin of the MKS Gen_L V1.x board,then plug it in）
@@ -94,14 +95,21 @@ The hardware list is shown in the figure below.
 
 ## 2.4 Menu introduction
 1. CAL:Calibrate the motor.
-   Make sure the MotType is Configure correctly.(default 1.8 °)
+
+   Make sure the MotType is Configure correctly.
+
+   (Default 1.8 °)
 
    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/CAL.png" width="600" height="600" />
 
 2. MotType:Select stepper motor type.
+
    0.9 ° ：The motor is a 0.9 degree stepper motor
+
    1.8 ° ：The motor is a 1.8 degree stepper motor
+
    (Default: 1.8 °)
+
    (note: when MotType is changed ,the motor must be calibrated again)
 
    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/MotType.png" width="600" height="600" />
@@ -119,7 +127,9 @@ The hardware list is shown in the figure below.
    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Mode.png" width="600" height="600" />
 
 4. Ma:Set the operating current in CR_OPEN mode. 
+
    Note: The CR_vFOC and CR_UART mode will automatically adjust the current according to the load.
+
    (Default: 1200)
 
    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/MA.png" width="600" height="600" />
