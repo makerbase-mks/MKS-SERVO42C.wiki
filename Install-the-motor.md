@@ -45,9 +45,12 @@ If the motor phase is wrong，The screen will always show “Phase Line Error！
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/Place%20the%20gasket.png)
 
 3. Fix the PCBA board
+
 4. Screw the screws
 (The length of screws is 40mm.)
+
 5. plug in the 4pin motor cable.
+
 6. The motor has been installed, as shown below.
 
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image1/Install%20the%20motor.png)
