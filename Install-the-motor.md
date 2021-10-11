@@ -49,7 +49,7 @@ If the motor phase is wrong，The screen will always show “Phase Line Error！
 4. Screw the screws
 (The length of screws is 40mm.)
 
-5. plug in the 4pin motor cable.
+5. Plug in the 4pin motor cable.
 
 6. The motor has been installed, as shown below.
 
