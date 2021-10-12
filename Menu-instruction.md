@@ -20,7 +20,6 @@
 
 # Operating instruction
 1.Equipped with 3 keys：
-
   Next ： move down.
 
   Enter ：Confirm.
