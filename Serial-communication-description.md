@@ -204,7 +204,7 @@
 
    The last two bytes(XX XX) define the number of pulses.if(XX XX = 0C 80),the motor(1.8 °, subdivision 16) will rotates one circle.
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20fd%20XX%20XX%20XX.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20fd%20XX%20XX%20XX.png)
 
    Return e0 and the result (uint8_t).
 
