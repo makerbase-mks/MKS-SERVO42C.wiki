@@ -131,7 +131,7 @@
 
    The XX highest bit indicates direction, and the XX lowest 7 bits indicate 128 speed gears, for example：
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%20xx.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%20xx.png)
 
    Such as:
 
