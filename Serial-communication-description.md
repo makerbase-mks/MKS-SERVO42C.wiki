@@ -202,7 +202,9 @@
 
    The third byte(XX) defines the direction and speed, such as command9.
 
-   The last two bytes(XX XX) define the number of pulses.if(XX XX = 0C 80),the motor(1.8 °, subdivision 16) will rotates one circle.
+   The last two bytes(XX XX) define the number of pulses.
+   
+   If(XX XX = 0C 80),the motor(1.8 °, subdivision 16) will rotates one circle.
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20fd%20XX%20XX%20XX.png)
 
@@ -214,7 +216,7 @@
 
    send “e0 fd 01 0c 80”, the motor rotates forward 360 °in speed 1.
 
-   send “e0 fd 86 0c 80”, the motor rotates reverses 360 °in speed 
+   send “e0 fd 86 0c 80”, the motor rotates reverses 360 °in speed 6.
 
    Example:
 
