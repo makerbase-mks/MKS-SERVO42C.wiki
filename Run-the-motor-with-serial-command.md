@@ -27,7 +27,6 @@
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20Uart%20Assistant.png)
 
 # Read the angle of the motor shaft
-
    Send 	e0 36 
 
    return       E0 00 00 00 4C
@@ -37,7 +36,6 @@
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%2036.png)
 
 # Run the motor forward/reverse
-
    Send      e0 f6 00
 
    return    E0 01
