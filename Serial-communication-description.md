@@ -2,6 +2,7 @@
 	The default ID for the following chapters is e0.
 
 # Read parameter coommand
+
 1. command 1 : e0 30 
 
    read the encoder value (the motor should be calibrated)
@@ -40,7 +41,7 @@
 
    return	e0 00 00 40 00  	(angle 90 °)
 
-4. command4: e0 39  
+4. command 4: e0 39  
 
    read the error of the motor shaft angle.
 
@@ -54,7 +55,7 @@
 
    return	e0 00 B7  (error 1 °)
  
-5. command5: e0 3a  
+5. command 5: e0 3a  
 
    read the En pins status.
 
@@ -68,7 +69,7 @@
 
    return	e0 01  		(enable)
 
-6. command6: e0 3e  
+6. command 6: e0 3e  
 
    read the motor shaft status.
 
@@ -84,7 +85,7 @@
 
 # Set subdivision command
 
-1. command7: e0 84 xx  
+1. command 7: e0 84 xx  
 
    Set subdivision from 1 to 256, the value will show in the screen of MStep option.For example:
 
@@ -108,7 +109,7 @@
 
 # Serial control command
 
-1. command8: e0 f3 xx  
+1. command 8: e0 f3 xx  
 
    Set the En pin status in CR_UART mode.
 
@@ -124,7 +125,7 @@
 
    return	e0 01  		(successful)
 
-2. command9: e0 f6 xx  
+2. command 9: e0 f6 xx  
 
    run the motor forward / reverse in a Constant speed.
 
@@ -152,7 +153,7 @@
 
    return	e0 01  		(successful)
 
-3. command10: e0 f7  
+3. command 10: e0 f7  
 
    stop the motor.
 
@@ -166,7 +167,7 @@
 	
    return	e0 01  		(successful)
 
-4. command11: e0 ff xx  
+4. command 11: e0 ff xx  
 
    Save/Clear the status set in command9.
 
@@ -195,7 +196,7 @@
 
    the motor will always rotates clockwise in speed(16) when power on.
 
-5. command12: e0 fd XX XX XX 
+5. command 12: e0 fd XX XX XX 
 
    The motor run to an angle in a speed.
 
