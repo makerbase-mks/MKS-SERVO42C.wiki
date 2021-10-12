@@ -6,9 +6,9 @@
 1. If an error message is show，please refer to part 3“err list”to fixed.
 
 2. When the motor is calibrating ,it will turn round step by step，then invert a round step by step ,the screen will show‘Cal...’.It will take a minute.
-
-   （If the motor jitter during calibration，It indicates that the wiring sequence is incorrect. Please adjust the wiring to fix it.）
-    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Calibration.png" width="600" height="600" />
+   
+   (If the motor jitter during calibration，It indicates that the wiring sequence is incorrect. Please adjust the wiring to fix it.)
+   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Calibration.png" width="600" height="600" />
 
 # The desciption of parameter
 1. -0.0° - the angle of the motor shaft.(unit degree)
@@ -17,39 +17,39 @@
 
 3. 0clk -  the pulses have been received.
 
-<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Parameter%20description.png" width="600" height="600" />
+   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Parameter%20description.png" width="600" height="600" />
 
 # Operating instruction
 1. Equipped with 3 keys：
-  Next ： move down.
+   Next ： move down.
 
-  Enter ：Confirm.
+   Enter ：Confirm.
 
-  Menu ：Enter/exit parameter setting menu.
+   Menu ：Enter/exit parameter setting menu.
 
-  As shown in the figure below:
+   As shown in the figure below:
 
-  <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Keys.png" width="600" height="200" />
+   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Keys.png" width="600" height="200" />
 
 2. How to View parameter 
 
-  Press the “Menu” key to Enter the Menu 
+   Press the “Menu” key to Enter the Menu 
  
-  press the “Next” key to move to the sub-option 
+   press the “Next” key to move to the sub-option 
 
-  press the “Enter”key, then it show the value.
+   press the “Enter”key, then it show the value.
 
 3. How to setting Parameter：
 
-  Press the “Menu” key to Enter the Menu 
+   Press the “Menu” key to Enter the Menu 
 
-  press the “Next” key to move to sub-option 
+   press the “Next” key to move to sub-option 
+ 
+   press the “Enter”key, it show the value.
 
-  press the “Enter”key, it show the value.
+   press the “Next” key to move to the value
 
-  press the “Next” key to move to the value
-
-  press the “Enter”key to set the value.
+   press the “Enter”key to set the value.
 
 # Menu introduction
 1. CAL:Calibrate the motor.
@@ -188,21 +188,21 @@
 
 13. 0_Mode :The motor will go back to zero point when power on.
 
-   Disable ：do not go back to zero point.
+    Disable ：do not go back to zero point.
 
-   DirMode ：go back to zero point with direction of CW or CCW (the direction is set in O_Dir menu).
+    DirMode ：go back to zero point with direction of CW or CCW (the direction is set in O_Dir menu).
 
-   NearMode ：go back to zero point with minimum angle.
+    NearMode ：go back to zero point with minimum angle.
 
-   (Default: Disable)
+    (Default: Disable)
 
-   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/0_Mode.png" width="600" height="600" />
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/0_Mode.png" width="600" height="600" />
 
 14. Set 0:Set the zero point for go back when power on.
 
     (O_Mode must not be Disable)
 
-   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Set%200.png" width="600" height="600" />
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Set%200.png" width="600" height="600" />
 
 
 15. 0_Speed :Set the speed of go back to zero point.
