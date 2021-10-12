@@ -5,6 +5,7 @@
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/38400.png)
 
 3. The serial ID(ex) of the driver board is set on the UartAddr option.
+   
    Default : e0
 
    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0.png" width="650" height="600" />
