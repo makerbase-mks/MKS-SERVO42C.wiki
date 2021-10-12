@@ -87,7 +87,9 @@
 
 1. command 7: e0 84 xx  
 
-   Set subdivision from 1 to 256, the value will show in the screen of MStep option.For example:
+   Set subdivision from 1 to 256, the value will show in the screen of MStep option.
+   
+   For example:
 
    Send “e0 84 07”，set 7 subdivision
 
@@ -200,7 +202,7 @@
 
    The motor run to an angle in a speed.
 
-   The third byte(XX) defines the direction and speed, such as command9.
+   The third byte(XX) defines the direction and speed, such as command 9.
 
    The last two bytes(XX XX) define the number of pulses.
    
