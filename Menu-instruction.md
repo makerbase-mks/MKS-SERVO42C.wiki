@@ -3,23 +3,24 @@
 * When the motor is powered on for the first time, it must to be calibrated.(motor without load)
 * If the board is removed from the motor, it must to be calibrated again.
 
-1.If an error message is show，please refer to part 3“err list”to fixed.
+1. If an error message is show，please refer to part 3“err list”to fixed.
 
-2.When the motor is calibrating ,it will turn round step by step，then invert a round step by step ,the screen will show‘Cal...’.It will take a minute.（If the motor jitter during calibration，It indicates that the wiring sequence is incorrect. Please adjust the wiring to fix it.）
+2. When the motor is calibrating ,it will turn round step by step，then invert a round step by step ,the screen will show‘Cal...’.It will take a minute.
 
-<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Calibration.png" width="600" height="600" />
+   （If the motor jitter during calibration，It indicates that the wiring sequence is incorrect. Please adjust the wiring to fix it.）
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Calibration.png" width="600" height="600" />
 
 # The desciption of parameter
-1.-0.0° - the angle of the motor shaft.(unit degree)
+1. -0.0° - the angle of the motor shaft.(unit degree)
 
-2.0.00err - the err of the motor shaft angle.
+2. 0.00err - the err of the motor shaft angle.
 
-3.0clk -  the pulses have been received.
+3. 0clk -  the pulses have been received.
 
 <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Parameter%20description.png" width="600" height="600" />
 
 # Operating instruction
-1.Equipped with 3 keys：
+1. Equipped with 3 keys：
   Next ： move down.
 
   Enter ：Confirm.
@@ -30,7 +31,7 @@
 
   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Keys.png" width="600" height="200" />
 
-2.How to View parameter 
+2. How to View parameter 
 
   Press the “Menu” key to Enter the Menu 
  
@@ -38,7 +39,7 @@
 
   press the “Enter”key, then it show the value.
 
-3.How to setting Parameter：
+3. How to setting Parameter：
 
   Press the “Menu” key to Enter the Menu 
 
@@ -168,10 +169,9 @@
 
     (Default: 38400)
 
-   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/38400.png" width="600" height="600" />
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/38400.png" width="600" height="600" />
 
 12. UartAddr :Set the ID of the motor for serial command.
-
     0xe0
 
     0xe1
@@ -180,13 +180,13 @@
 
     0xe9
 
-   (Default: 0xe0)
+    (Default: 0xe0)
 
-   Attention：If connected to multiple motors, the ID of each motor must be different.
+    Attention：If connected to multiple motors, the ID of each motor must be different.
 
-   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/UartAddr.png" width="600" height="600" />
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/UartAddr.png" width="600" height="600" />
 
-13.0_Mode :The motor will go back to zero point when power on.
+13. 0_Mode :The motor will go back to zero point when power on.
 
    Disable ：do not go back to zero point.
 
@@ -213,7 +213,7 @@
 
     4 ： slowest.
 
-<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/0_Speed.png" width="600" height="600" />
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/0_Speed.png" width="600" height="600" />
 
 16. 0_Dir :Set the direction of go back to zero point.
 
@@ -223,7 +223,7 @@
 
     (Default: CW)
 
-<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/0_Dir.png" width="600" height="600" />
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/0_Dir.png" width="600" height="600" />
 
 17. ACC:Set the acceleration of the motor.
 
@@ -239,6 +239,6 @@
 
     Attention：This function is reserved, just set to‘Disable’
 
-   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/ACC.png" width="600" height="600" />
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/ACC.png" width="600" height="600" />
 
 18. Exit :Exit the parameter setting menu.
