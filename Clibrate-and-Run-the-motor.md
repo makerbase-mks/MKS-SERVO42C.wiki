@@ -16,26 +16,26 @@
 
    STOP knob：Reset
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-1.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-1.png)
 
 2. Press the big knob on screen mainbard to perform menu operations ,as shown in the figure below.
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-2.png)
-
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-2.png)
+ 
 3. Select“Motion”，as shown in the figure below.
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-3.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-3.png)
 
 4. Select“Move Axis”->“Move X”->“Move 10mm”，as shown in the figure below.
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-4.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-4.png)
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-4(2).png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-4(2).png)
 
 5. Turn the big knob right,the position value increases and the motor rotates in the forward direction,as shown in the figure below.
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-5.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-5.png)
 
 6. Turn the big knob left,the position value decreases and the motor rotates in the reverse direction,as shown in the figure below.
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-6.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/4.2-6.png)
