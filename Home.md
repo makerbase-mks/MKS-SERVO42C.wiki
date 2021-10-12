@@ -28,7 +28,7 @@ We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C
 * Modules wiring description
   * [3Dprinter/engraving machine wiring](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/3D-printer-or-engraving-machine-wiring)
   * [STM32 board wiring](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/STM32-board-wiring)
-  * [Aduino board wiring](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Arduino-board-wiring)
+  * [Arduino board wiring](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Arduino-board-wiring)
   * [PLC wiring](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/PLC-wiring)
   * [Serial communication wiring](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Serial-communication-wiring)
 
