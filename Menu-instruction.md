@@ -52,7 +52,6 @@
 
 # Menu introduction
 1. CAL:Calibrate the motor.
-
    Make sure the MotType is Configure correctly.
 
    (Default 1.8 °)
