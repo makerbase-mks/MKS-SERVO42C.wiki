@@ -152,7 +152,7 @@
 
     Attention: After this option is Enabled, it automatically enable internal 256 subdivision, it can reduce the vibration and noise of the motor at low speed.
 
-   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/MPlyer.png" width="600" height="600" />
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/MPlyer.png" width="600" height="600" />
 
 11. UartBaud ：Set the baud rate of usart serial.
     9600，
