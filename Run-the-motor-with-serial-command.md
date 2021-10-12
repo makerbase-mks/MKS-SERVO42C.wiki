@@ -2,15 +2,15 @@
 
 1. Select “CR_UART”mode in the menu,as shown below.
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Select%20CR_UART%20mode.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Select%20CR_UART%20mode.png)
 
 2. Configure the baudrate, as shown below.
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20baudrate.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20baudrate.png)
 
 3. Configure the serial port ID, as shown below.
 
-<img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20serial%20ID.png" width="650" height="600" />
+   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20serial%20ID.png" width="650" height="600" />
 
 4. Configure the Uart Assistant
 
@@ -24,7 +24,7 @@
 
    As shown below:
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20Uart%20Assistant.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20Uart%20Assistant.png)
 
 # Read the angle of the motor shaft
 
@@ -34,7 +34,7 @@
 
    As shown below:
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%2036.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%2036.png)
 
 # Run the motor forward/reverse
 
@@ -46,7 +46,7 @@
 
    As shown below:
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%2000.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%2000.png)
 
    Send       e0 f6 80
 
@@ -56,4 +56,4 @@
 
    As shown below:
 
-![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%2080.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%2080.png)
