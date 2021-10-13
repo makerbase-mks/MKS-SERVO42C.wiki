@@ -8,4 +8,6 @@
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/Wiring%20Pinout%20and%20Size/Negative%20side.png)
 
 # size
+![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/Wiring%20Pinout%20and%20Size/42csize(1).jpg)
+
 ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/Wiring%20Pinout%20and%20Size/size.png)
