@@ -48,7 +48,7 @@ We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C
 * Video Tutorials
   * Unboxing
   * [Install the motor](https://www.youtube.com/watch?v=wOKaQiNkcyk)
-  * Menu
+  * [Menu](https://www.youtube.com/watch?v=YsptxOLfbUY)
   * Serial communication
 
 * [Error list](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Error-list)
