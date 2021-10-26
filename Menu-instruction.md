@@ -242,3 +242,14 @@
     <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/ACC.png" width="600" height="600" />
 
 18. Exit :Exit the parameter setting menu.
+
+# Parameter configuration suggestions
+The default configuration is more suitable for the low-speed operation of the motor. Different environments require parameter configuration. The parameter configuration suggestions are given below.
+
+* Low speed operation:
+  ACC	   : Disable
+  MPlyer : Enable (Enable subdivision interpolation, the motor runs more smoothly)
+ 
+* High-speed operation:
+  MPlyer : Disable
+  ACC    : Choose the right acceleration, the motor will respond faster
