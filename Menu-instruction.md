@@ -247,9 +247,13 @@
 The default configuration is more suitable for the low-speed operation of the motor. Different environments require parameter configuration. The parameter configuration suggestions are given below.
 
 * Low speed operation:
+
   ACC	   : Disable
+
   MPlyer : Enable (Enable subdivision interpolation, the motor runs more smoothly)
  
 * High-speed operation:
+
   MPlyer : Disable
+
   ACC    : Choose the right acceleration, the motor will respond faster
