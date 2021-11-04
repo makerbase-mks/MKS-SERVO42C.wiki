@@ -130,17 +130,17 @@
 2. command 9: e0 f6 xx  
 
    run the motor forward / reverse in a Constant speed.
-
+   
+   Such as: 42C_ Correspondence table of speed gear and RPM speed.
+   
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/42C_Correspondence%20table%20of%20speed%20gear%20and%20RPM%20speed.png)
+  
    Such as:
 
 
    The XX highest bit indicates direction, and the XX lowest 7 bits indicate 128 speed gears, for example：
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%20xx.png)
-
-   Such as: 42C_ Correspondence table of speed gear and RPM speed.
-   
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/42C_Correspondence%20table%20of%20speed%20gear%20and%20RPM%20speed.png)
 
    Send “e0 f6 01”，The motor rotates forward at the speed of 1；
 
