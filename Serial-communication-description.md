@@ -137,13 +137,13 @@
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%20xx.png)
 
-   Send “e0 f6 01”，The motor rotates forward at the speed of 1；
+   Send “e0 f6 01”，The motor rotates forward at the speed of 1 gear；
 
-   Send “e0 f6 81”，The motor reverses at the speed of 1；
+   Send “e0 f6 81”，The motor reverses at the speed of 1 gear；
 
-   Send “e0 f6 5a”，The motor rotates forward at the speed of 90；
+   Send “e0 f6 5a”，The motor rotates forward at the speed of 90 gear；
 
-   Send “e0 f6 da”，The motor reverses at the speed of 90；
+   Send “e0 f6 da”，The motor reverses at the speed of 90 gear；
 
    Return e0 and the result (uint8_t).
 
@@ -151,11 +151,11 @@
 
    Example:
 
-   Send 	e0 f6 10	(speed of 16)
+   Send 	e0 f6 10	(speed of 16 gear)
 
    return	e0 01  		(successful)
 
-   Supplement: 42C_ Correspondence table of speed gear and RPM speed.
+   **Supplement:** 42C_ Correspondence table of speed gear and RPM speed.
    
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/42C_Correspondence%20table%20of%20speed%20gear%20and%20RPM%20speed.png)
 
