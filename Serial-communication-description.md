@@ -155,6 +155,7 @@
 
    return	e0 01  		(successful)
 
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/42C_Correspondence%20table%20of%20speed%20gear%20and%20RPM%20speed.png)
 
 3. command 10: e0 f7  
 
