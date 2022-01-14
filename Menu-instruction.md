@@ -245,6 +245,8 @@
 
 # 3D printing parameter configuration suggestions
     MPlyer : Disable
-    ACC    : Choose 412 or 538 acceleration, the motor response is faster.
+    
+    ACC    : Choose 412 or 538 acceleration, the motor response is faster.
+
 
 
