@@ -244,7 +244,5 @@
 18. Exit :Exit the parameter setting menu.
 
 # 3D printing parameter configuration suggestions
-MPlyer : Disable
-ACC    : Choose 412 or 538 acceleration, the motor response is faster
-
-
+    MPlyer : Disable
+    ACC    : Choose 412 or 538 acceleration, the motor response is faster.
