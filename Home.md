@@ -39,7 +39,7 @@ We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C
   * [Software preparation](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Software-preparation)
   * [Serial communication format](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Serial-communication-format)
   * [Serial communication command description](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Serial-communication-description)
-  * [MKS SERVO42C CONTROL TOOL] (https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C-CONTROL-TOOL)
+  * [MKS SERVO42C CONTROL TOOL](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C-CONTROL-TOOL)
 
 * Run the motor
   * [Calibrate and run the motor](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Clibrate-and-Run-the-motor)
