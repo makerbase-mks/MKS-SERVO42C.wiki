@@ -1,16 +1,17 @@
-# Welcome to the MKS-SERVO42C wiki!
+# Welcome to the MKS-SERVO42C v1.1 wiki!
 We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C is the latest product.
-# Brief introduction
+# MKS-SERVO42C-V1.1 brief introduction 
+The MKS SERVO42C V1.1 firmware has made the following improvements：
+## Screen menu :
+1. Added automatic zero return option "Goto 0"
+2. Added the option "Restore" to restore the default parameters
 
-1. Easy to install and wire.
-2. Position/speed/ torque  closed-loop , it can run at high speed without losing step.
-3. Field-Oriented Control , low noise ,low vibration and Low calorific.
-4. 4 Half bridge driver with 8 MOSFET, high operating efficiency.
-5. 14bit magnetic encoder，high angle resolution.
-6. Support 1-256 subdivision, odd subdivision (such as 11 subdivision) is also available.
-7. Support motors with 0.9 degree or 1.8 degree.
-8. Maximum speed 1000RPM.
-9. With usart interface，you can connect the computer by serial port ,for parameter adjustment and query.
+## Serial command:
+1. All screen menu functions are realized;
+2. The check value is added to the sent and received data;
+3. PID, acceleration (ACC), maximum torque (MaxT) parameters can be set;
+4. The speed of the serial control motor can be set arbitrarily (0.6RPM ~ 1200RPM);
+5. For direct position control, the number of sent pulses is changed to uint32 data type.
 
 # Contents
 * Hardware description
