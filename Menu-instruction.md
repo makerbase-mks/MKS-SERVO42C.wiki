@@ -223,9 +223,14 @@
 
     (Default: CW)
 
+    Note: For NearMode, the setting of 0_Dir should be consistent with the actual running direction of the motor, otherwise it will fail to return to zero.
+
     <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/0_Dir.png" width="600" height="600" />
 
-17. ACC:Set the acceleration of the motor.
+17. Goto 0: Back to the origin (need to set "0_Mode" and "Set 0" first).
+ <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Goto%200.png" width="600" height="600" />
+
+18. ACC:Set the acceleration of the motor.
 
     Disable
 
@@ -241,7 +246,11 @@
 
     <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/ACC.png" width="600" height="600" />
 
-18. Exit :Exit the parameter setting menu.
+19. Restore: Restore default parameters.
+  
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Restore.png" width="600" height="600" />
+
+20. Exit :Exit the parameter setting menu.
 
 # 3D printing parameter configuration suggestions
     MPlyer : Disable
