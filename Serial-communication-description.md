@@ -553,7 +553,7 @@
   
    Vrpm = (1 × 3000)/(150 × 200) = 1
 
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/42C_Correspondence%20table%20of%20speed%20gear%20and%20RPM%20speed.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/vel%20V1.1.png)
 
 3. command 32: e0 f7 d7 
 
