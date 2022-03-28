@@ -3,131 +3,519 @@
 
 # Read parameter coommand
 
-1. command 1 : e0 30 
+1. command 1 : e0 30 tCHK
 
    read the encoder value (the motor should be calibrated)
 
-   Return e0 and the value(uint16_t) of encoder. The returned value ranges from 0 to FFFF.
+   Return e0, encoder value(uint16_t), tCHK. The returned value ranges from 0 to FFFF.
 
    Example:
 
-   Send 	e0 30
+   Send 	e0 30 10
 
-   return	e0 40 00
+   return	e0 40 00 20
 
-2. command 2 : e0 33 
+2. command 2 : e0 33 tCHK
 
    Read the number of pulses received
 
-   Return e0 and the number of pulses(int32_t).
+   Return e0, number pulses(int32_t),tCHK.
 
    Example:
 
-   Send 	e0 33
+   Send 	e0 33 13
 
-   return	e0 00 00 01 00  	(256 pulses)
+   return	e0 00 00 01 00 e1 	(256 pulses)
 
-3. command 3 : e0 36  
+3. command 3 : e0 36 tCHK 
 
    read the angle of the motor shaft.
 
-   Return e0 and the angle(int32_t).
+   Return e0 , angle(int32_t), tCHK.
 
    The motor rotates one circle, the corresponding angle value range is 0~65535.
 
    Example:
 
-   Send 	e0 36
+   Send 	e0 36 16
 
-   return	e0 00 00 40 00  	(angle 90 °)
+   return	e0 00 00 40 00 20 	(angle 90 °)
 
-4. command 4: e0 39  
+4. command 4: e0 39 tCHK  
 
    read the error of the motor shaft angle.
 
-   Return e0 and the error(int16_t).
+   Return e0, error(int16_t), tCHK.
 
    The error is the difference between the angle you want to control minus the real-time angle of the motor, 0-FFFF corresponds to 0~360°, for example, when the angle error is 1°, the return error is 65536/360= 182.444, and so on.
 
    Example:
 
-   Send 		e0 39
+   Send 	e0 39 19
 
-   return	e0 00 B7  (error 1 °)
+   return	e0 00 B7 97  (error 1 °)
  
-5. command 5: e0 3a  
+5. command 5: e0 3a tCHK 
 
    read the En pins status.
 
-   Return e0 and the status (uint8_t).
+   Return e0, status (uint8_t), tCHK.
 
    Status: 01-enable;02-disable;00-error
 
    Example:
 
-   Send 		e0 3a
+   Send 		e0 3a 1a
 
-   return	e0 01  		(enable)
+   return	e0 01 e1 		(enable)
 
-6. command 6: e0 3e  
+6. command 6: e0 3e tCHK 
 
    read the motor shaft status.
 
-   Return e0 and the status (uint8_t).
+   Return e0, status (uint8_t), tCHK.
 
    Status: 01-blocked; 02- unblocked; 00-error
 
    Example:
 
-   Send 		e0 3e
+   Send 	e0 3e 1e
 
-   return	e0 02  	(unblocked)
+   return	e0 02 e2 	(unblocked)
 
-# Set subdivision command
+# Set system parameter command
 
-1. command 7: e0 84 xx  
+1. command 7: e0 80 00 tCHK
+   
+   Calibrate the encoder
+
+   Before calibrating the encoder, make sure that the motor is not under load! ! !
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+
+   For example:
+
+   Send “e0 80 00 60”  (Calibrate )
+   
+   return "e0 01 e1"   (succeeded)
+
+2. command 8: e0 81 xx tCHK
+   
+   Set the motor type
+   
+   xx : 00-0.9° motor; 01-1.8° motor
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+
+   For example:
+
+   Send "e0 81 01 62"   (Modify the motor type to 1.8°)
+   
+   return "e0 01 e1"    (successful)
+
+3. command 9: e0 82 xx tCHK
+  
+   Set control mode
+    
+   xx : 00-CR_OPEN; 01-CR_vFOC; 02-CR_UART
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+   
+   For example:
+
+   Send "e0 82 02 62"   (Set uart control mode)
+   
+   return "e0 01 e1"    (successful)
+
+4. command 10: e0 83 xx tCHK
+
+   Set current gear(Ma).
+   
+   0,200,400, ...,3000
+
+   XX: 00-0Ma
+
+   01-200Ma
+
+   02-400Ma
+
+   ...
+
+   0f-3000Ma 
+
+   For example:
+
+   Send “e0 83 01 6b”，set 200ma current 
+
+   Send “e0 83 08 b2”，set 1400ma current 
+ 
+   Send “e0 84 0a 64”，set 2000ma current 
+
+   And so on...
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+
+5. command 11: e0 84 xx tCHK  
 
    Set subdivision from 1 to 256, the value will show in the screen of MStep option.
    
    For example:
 
-   Send “e0 84 07”，set 7 subdivision
+   Send “e0 84 07 6b”，set 7 subdivision
 
-   Send “e0 84 4e”，set 78 subdivision
+   Send “e0 84 4e b2”，set 78 subdivision
  
-   Send “e0 84 00”，set 256 subdivision
+   Send “e0 84 00 64”，set 256 subdivision
 
    And so on...
 
-   Return e0 and the result (uint8_t).
+   Return e0 , result (uint8_t), tCHK.
 
    result: 01- successful; 00- Failure
 
    Example:
 
-   Send 	e0 84 1a	(26 subdivision)
+   Send 	e0 84 1a 7e	(26 subdivision)
 
-   return	e0 01  		(successful)
+   return	e0 01 e1	(successful)
+
+6. command 12: e0 85 xx tCHK  
+
+   Set the active level of the En pin
+
+   xx : 00-Low level enable (L); 01-High level enable (H); 02-Always enabled (Hold)
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+   
+   For example:
+
+   Send "e0 85 00 65"     (Set Low level enable)
+   
+   return "e0 01 e1"      (successful)
+
+
+7. command 13: e0 86 xx tCHK  
+
+   Set the positive direction of motor rotation
+
+   xx : 00-Clockwise rotation(CW); 01-Counterclockwise(CCW)
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+   
+   For example:
+
+   Send "e0 86 00 66"     (Clockwise rotation)
+   
+   return "e0 01 e1"      (successful)
+
+
+8. command 14: e0 87 xx tCHK  
+
+   Set the automatic screen-off function
+
+   xx : 00-disable; 01-Enable
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+   
+   For example:
+
+   Send "e0 87 01 67"    (Enable)
+   
+   return "e0 01 e1"     (successful)
+
+9. command 15: e0 88 xx tCHK  
+
+   Set the stall protection function.
+
+   xx : 00-disable; 01-Enable
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+   
+   For example:
+
+   Send "e0 88 01 68"    (Enable)
+   
+   return "e0 01 e1"     (successful)
+
+10. command 16: e0 89 xx tCHK  
+
+    Set subdivision interpolation function
+
+    xx : 00-disable; 01-Enable
+
+    Return e0 , result (uint8_t), tCHK.
+
+    result: 01- successful; 00- Failure
+   
+    For example:
+
+    Send "e0 89 01 69"    (Enable)
+   
+    return "e0 01 e1"     (successful)
+
+11. command 17: e0 8a xx tCHK  
+
+    Set serial port baud rate
+
+    xx : 01-9600;
+
+    02-19200;
+   
+    03-25000;
+
+    04-38400;
+
+    05-57600;
+
+    06-115200.
+
+    Return e0 , result (uint8_t), tCHK.
+
+    result: 01- successful; 00- Failure
+   
+    For example:
+
+    Send "e0 8a 04 6e"    (38400 baud rate)
+   
+    return "e0 01 e1"     (successful)
+
+12. command 18: e0 8b xx tCHK  
+
+    Set serial communication address
+   
+    xx : 00-e0; 
+
+    01-e1;
+
+    ...
+
+    09-e9
+
+    Return e0 , result (uint8_t), tCHK.
+
+    result: 01- successful; 00- Failure
+   
+    For example:
+
+    Send "e0 8b 00 69"    (address:e0)
+   
+    return "e0 01 e1"     (successful)
+
+
+# Automatic zero return related commands
+
+1. command 19: e0 90 xx tCHK  
+
+   Set the mode of automatic zero return
+
+   xx : 00-Disable; 01-DirMode;02-NearMode
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+   
+   For example:
+
+   Send "e0 90 01 69"    (DirMode)
+   
+   return "e0 01 e1"     (successful)
+
+2. command 20: e0 91 00 tCHK  
+
+   Set the zero point for automatic zero return
+
+   (You need to set the mode of "0_Mode" first).
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+
+   For example:
+
+   Send "e0 91 00 71"    (Set)
+   
+   return "e0 01 e1"     (successful)
+
+3. command 21: e0 92 xx tCHK  
+
+   Set the speed of automatic zero return
+
+   (The range is 0~4, the smaller the value, the faster the speed).
+
+   xx : 00-0; 01-1;02-2;03-3;04-4
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+   
+   For example:
+
+   Send "e0 92 01 72"    (speed 1)
+   
+   return "e0 01 e1"     (successful)
+
+4. command 22: e0 93 xx tCHK  
+
+   Set the direction of automatic zero return
+   
+   For the near mode zero return mode NearMode, 
+   
+   the setting of 0_Dir should be consistent with the actual running direction of the motor, 
+   
+   otherwise it will fail to return to zero.
+
+   xx : 00-Clockwise direction(CW); 01-Counterclockwise
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+   
+   For example:
+
+   Send "e0 93 00 73"    (CW)
+   
+   return "e0 01 e1"     (successful)
+
+5. command 23: e0 94 00 tCHK  
+
+   Return to zero
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+
+   For example:
+
+   Send "e0 94 00 74"    (Return to zero)
+   
+   return "e0 01 e1"     (successful)
+
+# Set PID/acceleration/torque parameter command
+
+1. command 24: e0 a1 xx xx tCHK
+ 
+   Set the position Kp parameter. (Kp default value is 0x650)
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+
+   For example:
+
+   Send "e0 a1 01 20 a2"    (Kp = 0x120)
+   
+   return "e0 01 e1"     (successful)
+
+2. command 25: e0 a2 xx xx tCHK
+ 
+   Set the position Ki parameter. (Ki default value is 1)
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+
+   For example:
+
+   Send "e0 a2 00 02 84"    (Ki = 2)
+   
+   return "e0 01 e1"     (successful)
+
+3. command 26: e0 a3 xx xx tCHK
+ 
+   Set the position Kd parameter. (Kd default value is 0x650)
+
+   Improper setting of PID parameters, the motor may vibrate, please set the parameters carefully! ! !
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+
+   For example:
+
+   Send "e0 a3 02 50 d5"    (Kd = 0x250)
+   
+   return "e0 01 e1"     (successful)
+
+4. command 27: e0 a4 xx xx tCHK
+ 
+   Set acceleration ACC parameters
+
+   If the ACC setting is too large, it may damage the driver board, please set the parameters carefully! ! !
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+
+   For example:
+
+   Send "e0 a4 00 80 04"    (ACC = 0x80)
+   
+   return "e0 01 e1"     (successful)
+
+5. command 28: e0 a5 xx xx tCHK
+ 
+   Set the maximum torque MaxT parameter
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+
+   For example:
+
+   Send "e0 a5 02 58 df"    (MaxT = 0x258)
+   
+   return "e0 01 e1"     (successful)
+
+# Restore default parameter command
+1. command 29: e0 3f tCHK
+ 
+   Restore default parameters
+
+   Return e0 , result (uint8_t), tCHK.
+
+   result: 01- successful; 00- Failure
+
+   For example:
+
+   Send "e0 3f 1f"       (Restore)
+   
+   return "e0 01 e1"     (successful)
 
 # Serial control command
 
-1. command 8: e0 f3 xx  
+1. command 30: e0 f3 xx tCHK 
 
    Set the En pin status in CR_UART mode.
 
    status: 01-enable; 00-disable
 
-   Return e0 and the result (uint8_t).
+   Return e0, result (uint8_t), tCHK .
 
    result: 01- successful; 00- Failure
 
    Example:
 
-   Send 	e0 f3 01	(enable)
+   Send 	e0 f3 01 d4	    (enable)
 
-   return	e0 01  		(successful)
+   return	e0 01 e1            (successful)
 
-2. command 9: e0 f6 xx  
+2. command 31: e0 f6 xx tCHK 
 
    run the motor forward / reverse in a Constant speed.   
   
@@ -137,27 +525,37 @@
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%20xx.png)
 
-   Send “e0 f6 01”，The motor rotates forward at the speed of 1 gear；
+   Send “e0 f6 01 d7”，The motor rotates forward at the speed of 1 gear；
 
-   Send “e0 f6 81”，The motor reverses at the speed of 1 gear；
+   Send “e0 f6 81 57”，The motor reverses at the speed of 1 gear；
 
-   Send “e0 f6 5a”，The motor rotates forward at the speed of 90 gear；
+   Send “e0 f6 5a 30”，The motor rotates forward at the speed of 90 gear；
 
-   Send “e0 f6 da”，The motor reverses at the speed of 90 gear；
+   Send “e0 f6 da b0”，The motor reverses at the speed of 90 gear；
 
-   Return e0 and the result (uint8_t).
+   Return e0 ,result (uint8_t),tCHK.
 
    result: 01- successful; 00- Failure
 
    Example:
 
-   Send 	e0 f6 10	(speed of 16 gear)
+   Send 	e0 f6 10 e6	(speed of 16 gear)
 
-   return	e0 01  		(successful)
+   return	e0 01 e1 	(successful)
+
+   The speed calculation formula is:
+
+   Vrpm = (speed × 3000)/(Mstep × 200)   1.8°motor
+   
+   Vrpm = (speed × 3000)/(Mstep × 400)   0.9°motor
+
+   Example: 1.8°motor，150subdivision，speed=1
+  
+   Vrpm = (1 × 3000)/(150 × 200) = 1
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/42C_Correspondence%20table%20of%20speed%20gear%20and%20RPM%20speed.png)
 
-3. command 10: e0 f7  
+3. command 32: e0 f7 d7 
 
    stop the motor.
 
@@ -167,64 +565,64 @@
 
    Example:
 
-   Send 	e0 f7	
+   Send 	e0 f7 d7        (stop)	
 	
    return	e0 01  		(successful)
 
-4. command 11: e0 ff xx  
+4. command 33: e0 ff xx tCHK  
 
    Save/Clear the status set in command9.
 
    xx: c8-save; ca-clean
   
-   Return e0 and the result (uint8_t).
+   Return e0, result (uint8_t), tCHK.
 
    result: 01- successful; 00- Failure
 
    Example:
-   Send 	e0 ff c8	(save the status)
+   Send 	e0 ff c8 a7	(save the status)
 		
-   return	e0 01  		(successful)
+   return	e0 01 e1 	(successful)
 
    Attention：The motor can rotates clockwise or counterclockwise at a constant speed when powered on.
 
    For example:
 
-   Send 		e0 f6 10
+   Send 		e0 f6 10 e6
 		
-   return		e0 01  	
+   return		e0 01 e1
 	
-   Send 		e0 ff c8
+   Send 		e0 ff c8 a7
 				
-   return	e0 01  		
+   return	e0 01 e1 		
 
    the motor will always rotates clockwise in speed(16) when power on.
 
-5. command 12: e0 fd XX XX XX 
+5. command 34: e0 fd xx xx xx xx xx tCHK 
 
    The motor run to an angle in a speed.
 
-   The third byte(XX) defines the direction and speed, such as command 9.
+   The third byte(xx) defines the direction and speed, such as command 9.
 
-   The last two bytes(XX XX) define the number of pulses.
+   The last two bytes(xx xx xx xx ) define the number of pulses.
    
-   If(XX XX = 0C 80),the motor(1.8 °, subdivision 16) will rotates one circle.
+   If(xx xx xx xx = 00 00 0C 80),the motor(1.8 °, subdivision 16) will rotates one circle.
 
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20fd%20XX%20XX%20XX.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/position%20control%20V1.1.png)
 
-   Return e0 and the result (uint8_t).
+   Return e0, result (uint8_t), tCHK.
 
    result: 01- successful; 00- Failure
 
    For example: (the motor(1.8 °, subdivision 16))
 
-   send “e0 fd 01 0c 80”, the motor rotates forward 360 °in speed 1.
+   send “e0 fd 01 00 00 0c 80 6a”, the motor rotates forward 360 °in speed 1.
 
-   send “e0 fd 86 0c 80”, the motor rotates reverses 360 °in speed 6.
+   send “e0 fd 86 00 00 0c 80 ef”, the motor rotates reverses 360 °in speed 6.
 
    Example:
 
-   Send 	e0 fd 32 0c 80		
+   Send 	e0 fd 32 00 00 0c 80 9b		
 		
    return	e0 01  		(successful)
 
