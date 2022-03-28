@@ -15,3 +15,11 @@
 5. The returned data format is the high 8 bits first.
 
 6. Returning ID 01 means that the command is correct, and returning ID 00 means that the command is wrong.
+7. Verification:
+  The last 1 byte is the sending check value tCHK or the receiving check value rCHK.
+  The check value is the low byte of the sum of all bytes.
+  E.g:
+  * send "e0 30 tCHK"
+   tCHK = (0xe0 + 0x30) & 0xFF = 0x110 & 0xFF = 0x10
+  * receive "e0 01 rCHK"
+   rCHK = (0xe0 + 0x01) & 0xFF = 0xe1 & 0xFF = 0xe1
