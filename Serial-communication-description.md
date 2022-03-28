@@ -523,7 +523,7 @@
 
    The XX highest bit indicates direction, and the XX lowest 7 bits indicate 128 speed gears, for example：
 
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%20xx.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/vel%20V1.1.png)
 
    Send “e0 f6 01 d7”，The motor rotates forward at the speed of 1 gear；
 
@@ -553,7 +553,7 @@
   
    Vrpm = (1 × 3000)/(150 × 200) = 1
 
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/vel%20V1.1.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/42C_Correspondence%20table%20of%20speed%20gear%20and%20RPM%20speed.png)
 
 3. command 32: e0 f7 d7 
 
