@@ -1,3 +1,4 @@
+# Applicable to MKS-SERVO42C-V1.1
 1. The sending and receiving settings of the serial port assistant are hex, and command bytes are not prefixed with 0x.
 
 2. The serial communication baud rate of the driver board 38400 is set on the UartBaud option
