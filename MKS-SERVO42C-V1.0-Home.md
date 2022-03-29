@@ -23,7 +23,7 @@ We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C
   * [Serial communication wiring](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Serial-communication-wiring)
 
 * Menu 
-  * [Menu instruction](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Menu-instruction)
+  * [Menu instruction](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Menu-instruction-V1.0)
 
 * Serial communication
   * [Software preparation](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Software-preparation)
