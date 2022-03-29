@@ -30,22 +30,22 @@
 # Read the angle of the motor shaft
    Send 	e0 36 
 
-   return       E0 00 00 00 4C
+   return       E0 00 00 00 00
 
    As shown below:
 
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%2036.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/image3/e0-36.png)
 
 # Run the motor forward/reverse
-   Send      e0 f6 00
+   Send      e0 f6 01
 
    return    E0 01
 
-   The motor rotates forward in speed 0.
+   The motor rotates forward in speed 1.
 
    As shown below:
 
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%2000.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/image3/e0-f6-01.png)
 
    Send       e0 f6 80
 
@@ -55,4 +55,4 @@
 
    As shown below:
 
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%2080.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/image3/e0-f6-81.png)
