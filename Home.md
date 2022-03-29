@@ -1,5 +1,5 @@
 # Welcome to the MKS-SERVO42C-V1.1 wiki!
-# For the old MKS-SERVO42C-V1.0 version, [please click here](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Home/1f861510c77cbc681b525667a4f4246420137694).
+# For the old MKS-SERVO42C-V1.0 version, [please click here](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C-V1.0-Home).
 We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C is the latest product.
 # MKS-SERVO42C-V1.1 brief introduction 
 The MKS SERVO42C V1.1 firmware has made the following improvements：
