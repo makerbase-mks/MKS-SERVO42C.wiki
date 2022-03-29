@@ -27,14 +27,14 @@ We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C
 
 * Serial communication
   * [Software preparation](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Software-preparation)
-  * [Serial communication format](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Serial-communication-format)
-  * [Serial communication command description](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Serial-communication-description)
+  * [Serial communication format](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Serial-communication-format-V1.0)
+  * [Serial communication command description](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Serial-communication-description-V1.0)
   * [MKS SERVO42C CONTROL TOOL](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/MKS-SERVO42C-CONTROL-TOOL)
 
 * Run the motor
   * [Calibrate and run the motor](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Clibrate-and-Run-the-motor)
   * [Automatic go back to zero point](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Automatic-go-back-to-zero-point)
-  * [Run the motor with serial command](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Run-the-motor-with-serial-command)
+  * [Run the motor with serial command](https://github.com/makerbase-mks/MKS-SERVO42C/wiki/Run-the-motor-with-serial-command-V1.0)
 
 * Video Tutorials
   * Unboxing
