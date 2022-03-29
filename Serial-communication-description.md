@@ -1,4 +1,4 @@
-#Applicable to MKS-SERVO42C-V1.0
+# Applicable to MKS-SERVO42C-V1.0
  Note: Please set the serial port ID first.(default:e0)
 	The default ID for the following chapters is e0.
 
