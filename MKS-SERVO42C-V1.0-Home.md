@@ -1,4 +1,4 @@
-# Welcome to the MKS-SERVO42C wiki!
+# Welcome to the MKS-SERVO42C-V1.0 wiki!
 We have 42A, 42B, 42C three kinds of products for you to choose, among which 42C is the latest product.
 # MKS-SERVO42C-V1.0 brief introduction 
 
