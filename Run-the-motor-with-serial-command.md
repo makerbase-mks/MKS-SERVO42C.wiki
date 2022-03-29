@@ -1,3 +1,4 @@
+# Applicable to MKS-SERVO42C-V1.1
 # Configure the motor
 
 1. Select “CR_UART”mode in the menu,as shown below.
@@ -27,31 +28,32 @@
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20Uart%20Assistant.png)
 
 # Read the angle of the motor shaft
-   Send 	e0 36 
+   
+  Send 	E0 36 16
+ 
+  return E0 FF FF F0 07 D5
 
-   return       E0 00 00 00 4C
+  As shown below:
 
-   As shown below:
-
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%2036.png)
+  ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/image3/uart-e0%2036%2016.png)
 
 # Run the motor forward/reverse
-   Send      e0 f6 00
+   Send e0 f6 10 e6
+   
+   return E0 01 E1
+   
+   The motor rotates forward in speed 16.
+   
+   As shown below:
 
-   return    E0 01
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/image3/uart-e0-f6-10-e6.png)
 
-   The motor rotates forward in speed 0.
+   Send e0 f6 90 66
+
+   return E0 01 E1
+
+   The motor rotates reverse in speed 16.
 
    As shown below:
 
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%2000.png)
-
-   Send       e0 f6 80
-
-   return     E0 01
-
-   The motor rotates reverse in speed 0.
-
-   As shown below:
-
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/e0%20f6%2080.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/image3/uart-e0-f6-90-66.png)
