@@ -155,7 +155,9 @@
     <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/MPlyer.png" width="600" height="600" />
 
 11. UartBaud ：Set the baud rate of usart serial.
+
     Disable
+
     9600，
 
     19200，
@@ -169,6 +171,7 @@
     115200,
 
     (Default: Disable)
+
     Attention:The baud rate must be configured before using serial communication.
 
     <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/38400.png" width="600" height="600" />
