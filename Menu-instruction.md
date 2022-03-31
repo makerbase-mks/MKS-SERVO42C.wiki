@@ -234,9 +234,9 @@
 
 17. Goto 0: Back to the origin (need to set "0_Mode" and "Set 0" first).
 
-   ("0_Mode"must not be Disable and "Set 0"has been done.)
+    ("0_Mode"must not be Disable and "Set 0"has been done.)
 
- <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Goto%200.png" width="600" height="600" />
+    <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Goto%200.png" width="600" height="600" />
 
 18. ACC:Set the acceleration of the motor.
 
