@@ -8,7 +8,7 @@
 
    read the encoder value (the motor should be calibrated)
 
-   Return e0, encoder value(uint16_t), tCHK. The returned value ranges from 0 to FFFF.
+   Return e0, encoder value(uint16_t), rCHK. The returned value ranges from 0 to FFFF.
 
    Example:
 
@@ -20,7 +20,7 @@
 
    Read the number of pulses received
 
-   Return e0, number pulses(int32_t),tCHK.
+   Return e0, number pulses(int32_t),rCHK.
 
    Example:
 
@@ -32,7 +32,7 @@
 
    read the angle of the motor shaft.
 
-   Return e0 , angle(int32_t), tCHK.
+   Return e0 , angle(int32_t),rCHK.
 
    The motor rotates one circle, the corresponding angle value range is 0~65535.
 
@@ -46,7 +46,7 @@
 
    read the error of the motor shaft angle.
 
-   Return e0, error(int16_t), tCHK.
+   Return e0, error(int16_t), rCHK.
 
    The error is the difference between the angle you want to control minus the real-time angle of the motor, 0-FFFF corresponds to 0~360°, for example, when the angle error is 1°, the return error is 65536/360= 182.444, and so on.
 
@@ -60,7 +60,7 @@
 
    read the En pins status.
 
-   Return e0, status (uint8_t), tCHK.
+   Return e0, status (uint8_t), rCHK.
 
    Status:
 
@@ -80,7 +80,7 @@
 
    read the motor shaft status.
 
-   Return e0, status (uint8_t), tCHK.
+   Return e0, status (uint8_t), rCHK.
 
    Status: 
 
@@ -104,7 +104,7 @@
 
    Before calibrating the encoder, make sure that the motor is not under load! ! !
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result: 
 
@@ -124,7 +124,7 @@
    
    xx : 00-0.9° motor; 01-1.8° motor
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result: 
 
@@ -144,7 +144,7 @@
     
    xx : 00-CR_OPEN; 01-CR_vFOC; 02-CR_UART
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result: 
 
@@ -184,7 +184,7 @@
 
    And so on...
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result: 
 
@@ -206,7 +206,7 @@
 
    And so on...
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result: 
 
@@ -226,7 +226,7 @@
 
    xx : 00-Low level enable (L); 01-High level enable (H); 02-Always enabled (Hold)
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result: 
 
@@ -247,7 +247,7 @@
 
    xx : 00-Clockwise rotation(CW); 01-Counterclockwise(CCW)
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result:
 
@@ -268,7 +268,7 @@
 
    xx : 00-disable; 01-Enable
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result:
 
@@ -288,7 +288,7 @@
 
    xx : 00-disable; 01-Enable
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result: 
 
@@ -308,7 +308,7 @@
 
     xx : 00-disable; 01-Enable
 
-    Return e0 , result (uint8_t), tCHK.
+    Return e0 , result (uint8_t), rCHK.
 
     result: 
 
@@ -338,7 +338,7 @@
 
     06-115200.
 
-    Return e0 , result (uint8_t), tCHK.
+    Return e0 , result (uint8_t), rCHK.
 
     result:
 
@@ -364,7 +364,7 @@
 
     09-e9
 
-    Return e0 , result (uint8_t), tCHK.
+    Return e0 , result (uint8_t), rCHK.
 
     result:
 
@@ -387,7 +387,7 @@
 
    xx : 00-Disable; 01-DirMode;02-NearMode
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result:
 
@@ -407,7 +407,7 @@
 
    (You need to set the mode of "0_Mode" first).
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result:
 
@@ -429,7 +429,7 @@
 
    xx : 00-0; 01-1;02-2;03-3;04-4
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result:
 
@@ -455,7 +455,7 @@
 
    xx : 00-Clockwise direction(CW); 01-Counterclockwise
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result: 
 
@@ -473,7 +473,7 @@
 
    Return to zero
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result:
 
@@ -493,7 +493,7 @@
  
    Set the position Kp parameter. (Kp default value is 0x650)
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result:
 
@@ -511,7 +511,7 @@
  
    Set the position Ki parameter. (Ki default value is 1)
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result: 
 
@@ -531,7 +531,7 @@
 
    Improper setting of PID parameters, the motor may vibrate, please set the parameters carefully! ! !
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result:
 
@@ -551,7 +551,7 @@
 
    If the ACC setting is too large, it may damage the driver board, please set the parameters carefully! ! !
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result: 
 
@@ -569,7 +569,7 @@
  
    Set the maximum torque MaxT parameter
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result:
 
@@ -588,7 +588,7 @@
  
    Restore default parameters
 
-   Return e0 , result (uint8_t), tCHK.
+   Return e0 , result (uint8_t), rCHK.
 
    result:
 
@@ -610,7 +610,7 @@
 
    status: 01-enable; 00-disable
 
-   Return e0, result (uint8_t), tCHK .
+   Return e0, result (uint8_t), rCHK .
 
    result: 
 
@@ -642,7 +642,7 @@
 
    Send “e0 f6 da b0”，The motor reverses at the speed of 90 gear；
 
-   Return e0 ,result (uint8_t),tCHK.
+   Return e0 ,result (uint8_t),rCHK.
 
    result: 
 
@@ -668,11 +668,10 @@
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/RPM.png)
 
-3. command 32: e0 f7 d7 
-
+3. command 32: e0 f7 tCHK
    stop the motor.
 
-   Return e0 and the result (uint8_t).
+   Return e0 and the result (uint8_t) and rCHK.
 
    result:
 
@@ -682,9 +681,9 @@
 
    Example:
 
-   Send 	e0 f7 d7        (stop)	
+   Send 	e0 f7 d7        
 	
-   return	e0 01  		(successful)
+   return	e0 01 e1 	(successful)
 
 4. command 33: e0 ff xx tCHK  
 
@@ -692,7 +691,7 @@
 
    xx: c8-save; ca-clean
   
-   Return e0, result (uint8_t), tCHK.
+   Return e0, result (uint8_t), rCHK.
 
    result:
 
@@ -715,7 +714,7 @@
 	
    Send 		e0 ff c8 a7
 				
-   return	e0 01 e1 		
+   return	        e0 01 e1 		
 
    the motor will always rotates clockwise in speed(16) when power on.
 
@@ -731,7 +730,9 @@
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/image3/position%20control%20V1.1.png)
 
-   Return e0, result (uint8_t), tCHK.
+   The speed (Vrpm) calculation formula is the same as command10.
+
+   Return e0, result (uint8_t), rCHK.
 
    result:
 
@@ -749,5 +750,5 @@
 
    Send 	e0 fd 32 00 00 0c 80 9b		
 		
-   return	e0 01  		(successful)
+   return	e0 01 e1   (successful)
 
