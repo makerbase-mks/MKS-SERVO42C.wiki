@@ -189,10 +189,9 @@
    00- Failure
 
    Example:
- 		
-                Send	e0 83 06 69		(1200ma)
+ 		Send	e0 83 06 69		(1200ma)
 
- 		return	e0 01 e1 		(successful)
+ 		return	e0 01 e1 	        (successful)
 
 5. command 11: e0 84 xx tCHK  
 
