@@ -292,7 +292,7 @@
    
    For example:
 
-   Send "e0 87 01 67"    (Enable)
+   Send "e0 87 00 67"    (disable)
    
    return "e0 01 e1"     (successful)
 
@@ -316,7 +316,7 @@
    
    For example:
 
-   Send "e0 88 01 68"    (Enable)
+   Send "e0 88 00 68"    (Disable)
    
    return "e0 01 e1"     (successful)
 
@@ -340,7 +340,7 @@
    
     For example:
 
-    Send "e0 89 01 69"    (Enable)
+    Send "e0 89 00 69"    (Disable)
    
     return "e0 01 e1"     (successful)
 
@@ -348,7 +348,9 @@
 
     Set serial port baud rate
 
-    xx : 01-9600;
+    xx :
+
+    01-9600;
 
     02-19200;
    
@@ -370,7 +372,7 @@
    
     For example:
 
-    Send "e0 8a 04 6e"    (38400 baud rate)
+    Send "e0 8a 04 6e"    (38400)
    
     return "e0 01 e1"     (successful)
 
