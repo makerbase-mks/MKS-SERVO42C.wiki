@@ -161,36 +161,28 @@
 4. command 10: e0 83 xx tCHK
 
    Set current gear(Ma).
-   
-   0,200,400, ...,3000
 
-   XX: 00-0Ma
+   XX: 00 0Ma
 
-   01-200Ma
+   01 200Ma
 
-   02-400Ma
+   02 400Ma
 
    ...
 
-   0f-3000Ma 
+   0c 2400Ma 
 
-   For example:
+   Return e0 and the result (uint8_t) and rCHK.
 
-   Send “e0 83 01 6b”，set 200ma current 
+   result:
 
-   Send “e0 83 08 b2”，set 1400ma current 
- 
-   Send “e0 84 0a 64”，set 2000ma current 
-
-   And so on...
-
-   Return e0 , result (uint8_t), rCHK.
-
-   result: 
-
-   01- successful;
+   01- successful; 
 
    00- Failure
+
+   Example:
+ 		Send	e0 83 06 69		(1200ma)
+ 		return	e0 01 e1 		(successful)
 
 5. command 11: e0 84 xx tCHK  
 
@@ -224,7 +216,13 @@
 
    Set the active level of the En pin
 
-   xx : 00-Low level enable (L); 01-High level enable (H); 02-Always enabled (Hold)
+   xx :
+
+   00-Low level enable (L);
+
+   01-High level enable (H); 
+
+   02-Always enabled (Hold)
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -236,7 +234,7 @@
    
    For example:
 
-   Send "e0 85 00 65"     (Set Low level enable)
+   Send "e0 85 00 65"     (active low)
    
    return "e0 01 e1"      (successful)
 
@@ -245,7 +243,11 @@
 
    Set the positive direction of motor rotation
 
-   xx : 00-Clockwise rotation(CW); 01-Counterclockwise(CCW)
+   xx : 
+
+   00 Clockwise rotation(CW); 
+
+   01 Counterclockwise(CCW)
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -257,7 +259,7 @@
    
    For example:
 
-   Send "e0 86 00 66"     (Clockwise rotation)
+   Send "e0 86 00 66"     (CW)
    
    return "e0 01 e1"      (successful)
 
@@ -266,7 +268,11 @@
 
    Set the automatic screen-off function
 
-   xx : 00-disable; 01-Enable
+   xx : 
+
+   00-disable;
+
+   01-Enable
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -286,7 +292,11 @@
 
    Set the stall protection function.
 
-   xx : 00-disable; 01-Enable
+   xx :
+
+   00-disable; 
+
+   01-Enable
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -306,7 +316,11 @@
 
     Set subdivision interpolation function
 
-    xx : 00-disable; 01-Enable
+    xx : 
+
+    00-disable;
+
+    01-Enable
 
     Return e0 , result (uint8_t), rCHK.
 
@@ -385,7 +399,13 @@
 
    Set the mode of automatic zero return
 
-   xx : 00-Disable; 01-DirMode;02-NearMode
+   xx :
+
+   00-Disable;
+
+   01-DirMode;
+
+   02-NearMode
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -417,7 +437,7 @@
 
    For example:
 
-   Send "e0 91 00 71"    (Set)
+   Send "e0 91 00 71"    (DirMode)
    
    return "e0 01 e1"     (successful)
 
@@ -426,8 +446,6 @@
    Set the speed of automatic zero return
 
    (The range is 0~4, the smaller the value, the faster the speed).
-
-   xx : 00-0; 01-1;02-2;03-3;04-4
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -439,9 +457,11 @@
    
    For example:
 
-   Send "e0 92 01 72"    (speed 1)
+   Send "e0 92 01 72"    
    
    return "e0 01 e1"     (successful)
+ 
+   Note: The mode of "0_Mode" needs to be set first.
 
 4. command 22: e0 93 xx tCHK  
 
@@ -453,7 +473,11 @@
    
    otherwise it will fail to return to zero.
 
-   xx : 00-Clockwise direction(CW); 01-Counterclockwise
+   xx : 
+
+   00-Clockwise direction(CW);
+
+   01-Counterclockwise
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -483,7 +507,7 @@
 
    For example:
 
-   Send "e0 94 00 74"    (Return to zero)
+   Send "e0 94 00 74"    
    
    return "e0 01 e1"     (successful)
 
@@ -521,7 +545,7 @@
 
    For example:
 
-   Send "e0 a2 00 02 84"    (Ki = 2)
+   Send "e0 a2 00 02 84" (Ki = 0x02)
    
    return "e0 01 e1"     (successful)
 
@@ -547,7 +571,7 @@
 
 4. command 27: e0 a4 xx xx tCHK
  
-   Set acceleration ACC parameters
+   Set acceleration ACC parameters.(Default 0x11e)
 
    If the ACC setting is too large, it may damage the driver board, please set the parameters carefully! ! !
 
