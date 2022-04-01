@@ -2,7 +2,7 @@
  Note: Please set the serial port ID first.(default:e0)
 	The default ID for the following chapters is e0.
 
-# Read parameter coommand
+# Read parameter command
 
 1. command 1 : e0 30 tCHK
 
