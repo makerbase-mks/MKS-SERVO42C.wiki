@@ -524,7 +524,7 @@
 
    The XX highest bit indicates direction, and the XX lowest 7 bits indicate 128 speed gears, for example：
 
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/vel%20V1.1.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/image3/vel%20V1.1.png)
 
    Send “e0 f6 01 d7”，The motor rotates forward at the speed of 1 gear；
 
@@ -609,7 +609,7 @@
    
    If(xx xx xx xx = 00 00 0C 80),the motor(1.8 °, subdivision 16) will rotates one circle.
 
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/position%20control%20V1.1.png)
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/image3/position%20control%20V1.1.png)
 
    Return e0, result (uint8_t), tCHK.
 
