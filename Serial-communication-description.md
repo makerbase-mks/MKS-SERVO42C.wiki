@@ -62,7 +62,13 @@
 
    Return e0, status (uint8_t), tCHK.
 
-   Status: 01-enable;02-disable;00-error
+   Status:
+
+   01-enable;
+
+   02-disable;
+
+   00-error
 
    Example:
 
@@ -76,7 +82,13 @@
 
    Return e0, status (uint8_t), tCHK.
 
-   Status: 01-blocked; 02- unblocked; 00-error
+   Status: 
+
+   01-blocked;
+
+   02- unblocked;
+
+   00-error
 
    Example:
 
@@ -94,7 +106,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result: 
+
+   01- successful;
+
+   00- Failure
 
    For example:
 
@@ -110,7 +126,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result: 
+
+   01- successful;
+
+   00- Failure
 
    For example:
 
@@ -126,7 +146,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result: 
+
+   01- successful;
+
+   00- Failure
    
    For example:
 
@@ -162,7 +186,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result: 
+
+   01- successful;
+
+   00- Failure
 
 5. command 11: e0 84 xx tCHK  
 
@@ -180,7 +208,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result: 
+
+   01- successful; 
+
+   00- Failure
 
    Example:
 
@@ -196,7 +228,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result: 
+
+   01- successful; 
+
+   00- Failure
    
    For example:
 
@@ -213,7 +249,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful;
+
+   00- Failure
    
    For example:
 
@@ -230,7 +270,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful; 
+
+   00- Failure
    
    For example:
 
@@ -246,7 +290,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result: 
+
+   01- successful;
+
+   00- Failure
    
    For example:
 
@@ -262,7 +310,11 @@
 
     Return e0 , result (uint8_t), tCHK.
 
-    result: 01- successful; 00- Failure
+    result: 
+
+    01- successful;
+
+    00- Failure
    
     For example:
 
@@ -288,7 +340,11 @@
 
     Return e0 , result (uint8_t), tCHK.
 
-    result: 01- successful; 00- Failure
+    result:
+
+    01- successful;
+
+    00- Failure
    
     For example:
 
@@ -310,7 +366,11 @@
 
     Return e0 , result (uint8_t), tCHK.
 
-    result: 01- successful; 00- Failure
+    result:
+
+    01- successful; 
+
+    00- Failure
    
     For example:
 
@@ -329,7 +389,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful;
+
+   00- Failure
    
    For example:
 
@@ -345,7 +409,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful;
+
+   00- Failure
 
    For example:
 
@@ -363,7 +431,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful; 
+
+   00- Failure
    
    For example:
 
@@ -385,7 +457,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result: 
+
+   01- successful;
+
+   00- Failure
    
    For example:
 
@@ -399,7 +475,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful;
+
+   00- Failure
 
    For example:
 
@@ -415,7 +495,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful; 
+
+   00- Failure
 
    For example:
 
@@ -429,7 +513,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result: 
+
+   01- successful; 
+
+   00- Failure
 
    For example:
 
@@ -445,7 +533,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful; 
+
+   00- Failure
 
    For example:
 
@@ -461,7 +553,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result: 
+
+   01- successful;
+
+   00- Failure
 
    For example:
 
@@ -475,7 +571,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful;
+
+   00- Failure
 
    For example:
 
@@ -490,7 +590,11 @@
 
    Return e0 , result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful;
+
+   00- Failure
 
    For example:
 
@@ -508,7 +612,11 @@
 
    Return e0, result (uint8_t), tCHK .
 
-   result: 01- successful; 00- Failure
+   result: 
+
+   01- successful; 
+
+   00- Failure
 
    Example:
 
@@ -536,7 +644,11 @@
 
    Return e0 ,result (uint8_t),tCHK.
 
-   result: 01- successful; 00- Failure
+   result: 
+
+   01- successful;
+
+   00- Failure
 
    Example:
 
@@ -562,7 +674,11 @@
 
    Return e0 and the result (uint8_t).
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful;
+
+   00- Failure
 
    Example:
 
@@ -578,7 +694,11 @@
   
    Return e0, result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful; 
+
+   00- Failure
 
    Example:
    Send 	e0 ff c8 a7	(save the status)
@@ -613,7 +733,11 @@
 
    Return e0, result (uint8_t), tCHK.
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful; 
+
+   00- Failure
 
    For example: (the motor(1.8 °, subdivision 16))
 
