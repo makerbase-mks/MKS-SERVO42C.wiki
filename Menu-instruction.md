@@ -256,7 +256,7 @@
 
 19. Restore: Restore default parameters.
 
-    Note: After the default parameters are restored, you need to power on the serial port again and reset the baud rate of the serial port to communicate with the serial port
+    Note: After the default parameters are restored, you need to power on the serial port again and reset the baud rate of the serial port to communicate with the serial port.
 
     <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image2/Restore.png" width="600" height="600" />
 
