@@ -114,9 +114,9 @@
 
    For example:
 
-   Send “e0 80 00 60”  (Calibrate )
+   Send “e0 80 00 60”  
    
-   return "e0 01 e1"   (succeeded)
+   return "e0 01 e1"   (succeessful)
 
 2. command 8: e0 81 xx tCHK
    
@@ -134,7 +134,7 @@
 
    For example:
 
-   Send "e0 81 01 62"   (Modify the motor type to 1.8°)
+   Send "e0 81 01 62"   (1.8° degree motor)
    
    return "e0 01 e1"    (successful)
 
@@ -142,7 +142,13 @@
   
    Set control mode
     
-   xx : 00-CR_OPEN; 01-CR_vFOC; 02-CR_UART
+   xx :
+
+   00-CR_OPEN;(open loop mode)
+
+   01-CR_vFOC;(Closed loop mode (STP/DIR interface))
+
+   02-CR_UART(Closed loop mode (UART interface))
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -154,7 +160,7 @@
    
    For example:
 
-   Send "e0 82 02 62"   (Set uart control mode)
+   Send "e0 82 02 62"   (CR_vFOC)
    
    return "e0 01 e1"    (successful)
 
@@ -162,7 +168,9 @@
 
    Set current gear(Ma).
 
-   XX: 00 0Ma
+   XX:
+
+   00 0Ma
 
    01 200Ma
 
