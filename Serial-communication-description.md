@@ -189,7 +189,8 @@
    00- Failure
 
    Example:
- 		Send	e0 83 06 69		(1200ma)
+ 		
+                Send	e0 83 06 69		(1200ma)
 
  		return	e0 01 e1 		(successful)
 
