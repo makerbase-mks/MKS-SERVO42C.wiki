@@ -144,7 +144,7 @@
     
    xx :
 
-   00-CR_OPEN;(open loop mode)
+   00-CR_OPEN;(Open loop mode)
 
    01-CR_vFOC;(Closed loop mode (STP/DIR interface))
 
