@@ -348,9 +348,9 @@
    
     return "e0 01 e1"     (successful)
 
-11. command 17: e0 8a xx tCHK  
+11. Set the baud rate（Same as the " UartBaud " option on screen）
 
-    Set serial port baud rate
+    Command17 : e0 8a xx tCHK
 
     xx :
 
@@ -380,9 +380,9 @@
    
     return "e0 01 e1"     (successful)
 
-12. command 18: e0 8b xx tCHK  
+12. Set the uart address（Same as the " UartAddr " option on screen）
 
-    Set serial communication address
+    Command18 : e0 8b xx tCHK
    
     xx : 00-e0; 
 
@@ -409,9 +409,9 @@
 
 # Automatic zero return related commands
 
-1. command 19: e0 90 xx tCHK  
+1. Set the mode of zeroMode（Same as the " 0_Mode " option on screen）
 
-   Set the mode of automatic zero return
+   Command19 : e0 90 xx tCHK
 
    xx :
 
@@ -435,11 +435,9 @@
    
    return "e0 01 e1"     (successful)
 
-2. command 20: e0 91 00 tCHK  
+2. Set the zero of zeroMode（Same as the " Set 0 " option on screen）
 
-   Set the zero point for automatic zero return
-
-   (You need to set the mode of "0_Mode" first).
+   Command20 : e0 91 xx tCHK
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -455,11 +453,11 @@
    
    return "e0 01 e1"     (successful)
 
-3. command 21: e0 92 xx tCHK  
+   Note: The mode of "0_Mode" needs to be set first.
 
-   Set the speed of automatic zero return
+3. Set the speed of zeroMode（Same as the " 0_Speed " option on screen）
 
-   (The range is 0~4, the smaller the value, the faster the speed).
+   Command21 : e0 92 xx tCHK
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -477,15 +475,9 @@
  
    Note: The mode of "0_Mode" needs to be set first.
 
-4. command 22: e0 93 xx tCHK  
+4. Set the dir of zeroMode（Same as the " 0_Dir " option on screen）
 
-   Set the direction of automatic zero return
-   
-   For the near mode zero return mode NearMode, 
-   
-   the setting of 0_Dir should be consistent with the actual running direction of the motor, 
-   
-   otherwise it will fail to return to zero.
+   Command22 : e0 93 xx tCHK
 
    xx : 
 
@@ -507,9 +499,11 @@
    
    return "e0 01 e1"     (successful)
 
-5. command 23: e0 94 00 tCHK  
+   Note: For NearMode, the setting of 0_Dir should be consistent with the actual running direction of the motor, otherwise it will fail to return to zero.
 
-   Return to zero
+5. Return to zero（Same as the " Goto 0 " option on screen）
+
+   Command23 : e0 94 00 tCHK
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -527,9 +521,11 @@
 
 # Set PID/acceleration/torque parameter command
 
-1. command 24: e0 a1 xx xx tCHK
- 
-   Set the position Kp parameter. (Kp default value is 0x650)
+1. Set the position Kp parameter
+
+   command24: e0 a1 XX XX tCHK
+
+   (Default 0x650).
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -545,9 +541,11 @@
    
    return "e0 01 e1"     (successful)
 
-2. command 25: e0 a2 xx xx tCHK
- 
-   Set the position Ki parameter. (Ki default value is 1)
+2. Set the position Ki parameter
+
+   command25: e0 a2 XX XX tCHK
+
+   (Default 1).
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -563,9 +561,11 @@
    
    return "e0 01 e1"     (successful)
 
-3. command 26: e0 a3 xx xx tCHK
- 
-   Set the position Kd parameter. (Kd default value is 0x650)
+3. Set the position Kd parameter
+
+   command26: e0 a3 XX XX tCHK
+
+   (Default 0x650).
 
    Improper setting of PID parameters, the motor may vibrate, please set the parameters carefully! ! !
 
@@ -583,9 +583,11 @@
    
    return "e0 01 e1"     (successful)
 
-4. command 27: e0 a4 xx xx tCHK
- 
-   Set acceleration ACC parameters.(Default 0x11e)
+4. Set the acceleration (ACC) parameter
+
+   command27: e0 a4 XX XX tCHK
+
+   (Default 0x11e).
 
    If the ACC setting is too large, it may damage the driver board, please set the parameters carefully! ! !
 
@@ -603,9 +605,13 @@
    
    return "e0 01 e1"     (successful)
 
-5. command 28: e0 a5 xx xx tCHK
- 
-   Set the maximum torque MaxT parameter
+   Important note: If the ACC parameter is set too large, it may damage the driver board, please set the parameters carefully!
+
+5. Set the maximum torque (MaxT) parameter
+
+   command28: e0 a5 XX XX tCHK
+
+   MaxT value range (0 ~ 0x4B0). (Default 0x4B0)
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -622,9 +628,7 @@
    return "e0 01 e1"     (successful)
 
 # Restore default parameter command
-1. command 29: e0 3f tCHK
- 
-   Restore default parameters
+1. command 29: e0 3f tCHK（Same as the " Restore" option on screen）
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -742,7 +746,9 @@
 		
    return	e0 01 e1 	(successful)
 
-   Attention：The motor can rotates clockwise or counterclockwise at a constant speed when powered on.
+   Attention1：The motor can rotates clockwise or counterclockwise at a constant speed when powered on.
+
+   Attention2: After the save is successful, the driver board will be disable, and it needs to be re-enabled.
 
    For example:
 
