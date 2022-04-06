@@ -407,7 +407,7 @@
     return "e0 01 e1"     (successful)
 
 
-# Automatic zero return related commands
+# Set zeroMode parameters command 
 
 1. Set the mode of zeroMode（Same as the " 0_Mode " option on screen）
 
