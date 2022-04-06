@@ -711,6 +711,7 @@
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/RPM.png)
 
 3. command 32: e0 f7 tCHK
+
    stop the motor.
 
    Return e0 and the result (uint8_t) and rCHK.
