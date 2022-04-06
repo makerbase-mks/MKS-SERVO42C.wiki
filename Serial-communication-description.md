@@ -519,7 +519,7 @@
    
    return "e0 01 e1"     (successful)
 
-# Set PID/acceleration/torque parameter command
+# Set PID/ACC/Torque command
 
 1. Set the position Kp parameter
 
