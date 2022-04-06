@@ -98,11 +98,11 @@
 
 # Set system parameter command
 
-1. command 7: e0 80 00 tCHK
-   
-   Calibrate the encoder
+1. Calibrate the encoder （Same as the "Cal" option on screen）
 
-   Before calibrating the encoder, make sure that the motor is not under load! ! !
+   command7 : e0 80 00 tCHK
+
+   (The motor must be unloaded.)
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -118,10 +118,10 @@
    
    return "e0 01 e1"   (succeessful)
 
-2. command 8: e0 81 xx tCHK
-   
-   Set the motor type
-   
+2. Set the motor type （Same as the " MotType " option on screen）
+
+   Command8 : e0 81 xx tCHK
+
    xx : 00-0.9° motor; 01-1.8° motor
 
    Return e0 , result (uint8_t), rCHK.
@@ -138,9 +138,9 @@
    
    return "e0 01 e1"    (successful)
 
-3. command 9: e0 82 xx tCHK
-  
-   Set control mode
+3. Set the work mode （Same as the " CtrMode " option on screen）
+
+   Command9 : e0 82 xx tCHK
     
    xx :
 
@@ -164,9 +164,9 @@
    
    return "e0 01 e1"    (successful)
 
-4. command 10: e0 83 xx tCHK
+4. Set the current gear （Same as the " Ma " option on screen）
 
-   Set current gear(Ma).
+   Command10 : e0 83 xx tCHK
 
    XX:
 
@@ -194,7 +194,9 @@
 
    return	e0 01 e1 	        (successful)
 
-5. command 11: e0 84 xx tCHK  
+5. Set subdivision （Same as the " MStep " option on screen）
+
+   Command11 : e0 84 xx tCHK
 
    Set subdivision from 1 to 256, the value will show in the screen of MStep option.
    
@@ -222,9 +224,9 @@
 
    return	e0 01 e1	(successful)
 
-6. command 12: e0 85 xx tCHK  
+6. Set the active of the En pin （Same as the " En " option on screen）
 
-   Set the active level of the En pin
+   Command12 : e0 85 xx tCHK
 
    xx :
 
@@ -249,9 +251,9 @@
    return "e0 01 e1"      (successful)
 
 
-7. command 13: e0 86 xx tCHK  
+7. Set the direction of motor rotation（Same as the " Dir " option on screen）
 
-   Set the positive direction of motor rotation
+   Command13 : e0 86 xx tCHK
 
    xx : 
 
@@ -274,9 +276,9 @@
    return "e0 01 e1"      (successful)
 
 
-8. command 14: e0 87 xx tCHK  
+8. Set automatic turn off the screen（Same as the " AutoSDD " option on screen）
 
-   Set the automatic screen-off function
+   Command14 : e0 87 xx tCHK
 
    xx : 
 
@@ -298,11 +300,11 @@
    
    return "e0 01 e1"     (successful)
 
-9. command 15: e0 88 xx tCHK  
+9. Set automatic turn off the screen（Same as the " AutoSDD " option on screen）
 
-   Set the stall protection function.
+   Command14 : e0 87 xx tCHK
 
-   xx :
+   xx:
 
    00-disable; 
 
@@ -322,9 +324,9 @@
    
    return "e0 01 e1"     (successful)
 
-10. command 16: e0 89 xx tCHK  
+10. Set the subdivision interpolation function（Same as the " MPlyer " option on screen）
 
-    Set subdivision interpolation function
+    Command16 : e0 89 xx tCHK
 
     xx : 
 
