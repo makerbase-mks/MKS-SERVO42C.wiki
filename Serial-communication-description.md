@@ -676,6 +676,22 @@
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/image3/vel%20V1.1.png)
 
+   The speed calculation formula is:
+
+   Vrpm = (speed × 3000)/(Mstep × 200)   1.8°motor
+   
+   Vrpm = (speed × 3000)/(Mstep × 400)   0.9°motor
+
+   Example: 1.8°motor，150subdivision，speed=1
+  
+   Vrpm = (1 × 3000)/(150 × 200) = 1
+
+   Part of the speed is as follows:
+
+   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/RPM.png)
+   
+   Such as:
+
    Send “e0 f6 01 d7”，The motor rotates forward at the speed of 1 gear；
 
    Send “e0 f6 81 57”，The motor reverses at the speed of 1 gear；
@@ -698,17 +714,6 @@
 
    return	e0 01 e1 	(successful)
 
-   The speed calculation formula is:
-
-   Vrpm = (speed × 3000)/(Mstep × 200)   1.8°motor
-   
-   Vrpm = (speed × 3000)/(Mstep × 400)   0.9°motor
-
-   Example: 1.8°motor，150subdivision，speed=1
-  
-   Vrpm = (1 × 3000)/(150 × 200) = 1
-
-   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/RPM.png)
 
 3. command 32: e0 f7 tCHK
 
