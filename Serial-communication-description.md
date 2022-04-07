@@ -234,11 +234,11 @@
 
    xx :
 
-   00-Low level enable (L);
+   00-active low (L);
 
-   01-High level enable (H); 
+   01-active high  (H); 
 
-   02-Always enabled (Hold)
+   02-active always (Hold)
 
    Return e0 , result (uint8_t), rCHK.
 
@@ -261,9 +261,9 @@
 
    xx : 
 
-   00 Clockwise rotation(CW); 
+   00 CW; 
 
-   01 Counterclockwise(CCW)
+   01 CCW
 
    Return e0 , result (uint8_t), rCHK.
 
