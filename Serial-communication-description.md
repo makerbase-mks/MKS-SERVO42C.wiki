@@ -644,9 +644,11 @@
 
    For example:
 
-   Send "e0 3f 1f"       (Restore)
+   Send "e0 3f 1f"       
    
    return "e0 01 e1"     (successful)
+
+   Note: After restoring the default parameters, you need to power on again and reset the serial port baud rate before serial communication
 
 # Serial control command
 
