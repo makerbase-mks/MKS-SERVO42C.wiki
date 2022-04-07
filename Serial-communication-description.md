@@ -261,9 +261,9 @@
 
    xx : 
 
-   00 CW; 
+   00-CW; 
 
-   01 CCW
+   01-CCW
 
    Return e0 , result (uint8_t), rCHK.
 
