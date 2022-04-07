@@ -688,8 +688,12 @@
    
    Vrpm = (speed × 3000)/(Mstep × 400)   0.9°motor
 
-   Example: 1.8°motor，150subdivision，speed=1
-  
+   (Mstep is set by command8 or by the screen menu)
+
+   For example:
+
+   1.8 degree motor, Mstep = 150, Speed=1
+
    Vrpm = (1 × 3000)/(150 × 200) = 1
 
    Part of the speed is as follows:
