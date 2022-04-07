@@ -138,7 +138,7 @@
 
    For example:
 
-   Send "e0 81 01 62"   (1.8° degree motor)
+   Send "e0 81 01 62"   (1.8 degree motor)
    
    return "e0 01 e1"    (successful)
 
