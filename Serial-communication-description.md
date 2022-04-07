@@ -122,7 +122,11 @@
 
    Command8 : e0 81 xx tCHK
 
-   xx : 00-0.9° motor; 01-1.8° motor
+   xx : 
+
+   00-0.9° motor;
+
+   01-1.8° motor
 
    Return e0 , result (uint8_t), rCHK.
 
