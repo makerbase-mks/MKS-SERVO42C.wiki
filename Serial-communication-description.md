@@ -406,7 +406,7 @@
    
     For example:
 
-    Send "e0 8b 00 69"    (address:e0)
+    Send "e0 8b 02 6d"    (e2)
    
     return "e0 01 e1"     (successful)
 
