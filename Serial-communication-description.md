@@ -743,7 +743,11 @@
 
    Save/Clear the status set in command9.
 
-   xx: c8-save; ca-clean
+   xx:
+
+   c8-save;
+
+   ca-clean
   
    Return e0, result (uint8_t), rCHK.
 
