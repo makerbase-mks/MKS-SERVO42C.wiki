@@ -485,9 +485,9 @@
 
    xx : 
 
-   00-Clockwise direction(CW);
+   00-CW;
 
-   01-Counterclockwise
+   01-CCW
 
    Return e0 , result (uint8_t), rCHK.
 
