@@ -24,7 +24,7 @@
    The check value is the low byte of the sum of all bytes.
 
    E.g:
-  * send "e0 30 tCHK"
+   * send "e0 30 tCHK"
    tCHK = (0xe0 + 0x30) & 0xFF = 0x110 & 0xFF = 0x10
-  * receive "e0 01 rCHK"
+   * receive "e0 01 rCHK"
    rCHK = (0xe0 + 0x01) & 0xFF = 0xe1 & 0xFF = 0xe1
