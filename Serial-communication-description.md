@@ -304,7 +304,7 @@
    
    return "e0 01 e1"     (successful)
 
-9.Set the stall protection（Same as the " Protect " option on screen）
+9. Set the stall protection（Same as the " Protect " option on screen）
 
    Command15 : e0 88 xx tCHK
 
