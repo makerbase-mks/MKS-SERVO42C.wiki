@@ -304,29 +304,21 @@
    
    return "e0 01 e1"     (successful)
 
-9. Set automatic turn off the screen（Same as the " AutoSDD " option on screen）
+9.Set the stall protection（Same as the " Protect " option on screen）
 
-   Command14 : e0 87 xx tCHK
+   Command15 : e0 88 xx tCHK
 
-   xx:
+   00-Disable 	
 
-   00-disable; 
+   01-Enable  	
 
-   01-Enable
+   Return e0 and the result (uint8_t) and rCHK.
 
-   Return e0 , result (uint8_t), rCHK.
+   result: 01- successful; 00- Failure
 
-   result: 
-
-   01- successful;
-
-   00- Failure
-   
-   For example:
-
-   Send "e0 88 00 68"    (Disable)
-   
-   return "e0 01 e1"     (successful)
+   Example:
+ 		Send	e0 88 00 68		(Disable)
+ 		return	e0 01 e1 		(successful)
 
 10. Set the subdivision interpolation function（Same as the " MPlyer " option on screen）
 
