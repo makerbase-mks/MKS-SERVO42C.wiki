@@ -174,15 +174,15 @@
 
    XX:
 
-   00 0Ma
+   00-0Ma
 
-   01 200Ma
+   01-200Ma
 
-   02 400Ma
+   02-400Ma
 
    ...
 
-   0c 2400Ma 
+   0c-2400Ma 
 
    Return e0 and the result (uint8_t) and rCHK.
 
