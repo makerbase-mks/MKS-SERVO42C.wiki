@@ -177,6 +177,7 @@
     <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/38400.png" width="600" height="600" />
 
 12. UartAddr :Set the ID of the motor for serial command.
+
     0xe0
 
     0xe1
