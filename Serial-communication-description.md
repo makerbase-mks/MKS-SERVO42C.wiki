@@ -595,8 +595,6 @@
 
    (Default 0x11e).
 
-   If the ACC setting is too large, it may damage the driver board, please set the parameters carefully! ! !
-
    Return e0 , result (uint8_t), rCHK.
 
    result: 
