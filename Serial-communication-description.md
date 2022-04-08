@@ -463,7 +463,7 @@
 
    Command21 : e0 92 xx tCHK
 
-  (Range 0~4, the smaller the value, the faster the speed)
+   (Range 0~4, the smaller the value, the faster the speed)
 
    Return e0 , result (uint8_t), rCHK.
 
