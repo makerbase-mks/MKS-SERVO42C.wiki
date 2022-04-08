@@ -23,6 +23,8 @@
 
    Send Options: select “HEX”
 
+   Check Automatically send additional as, select the calibration algorithm as CHECKSUM-8.
+
    As shown below:
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20Uart%20Assistant.png)
