@@ -19,11 +19,11 @@
 
 7. Verification:
 
-  The last 1 byte is the sending check value tCHK or the receiving check value rCHK.
+   The last 1 byte is the sending check value tCHK or the receiving check value rCHK.
+ 
+   The check value is the low byte of the sum of all bytes.
 
-  The check value is the low byte of the sum of all bytes.
-
-  E.g:
+   E.g:
   * send "e0 30 tCHK"
    tCHK = (0xe0 + 0x30) & 0xFF = 0x110 & 0xFF = 0x10
   * receive "e0 01 rCHK"
