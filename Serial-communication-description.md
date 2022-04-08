@@ -314,10 +314,15 @@
 
    Return e0 and the result (uint8_t) and rCHK.
 
-   result: 01- successful; 00- Failure
+   result:
+
+   01- successful;
+
+   00- Failure
 
    Example:
  		Send	e0 88 00 68		(Disable)
+
  		return	e0 01 e1 		(successful)
 
 10. Set the subdivision interpolation function（Same as the " MPlyer " option on screen）
