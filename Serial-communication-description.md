@@ -321,9 +321,10 @@
    00- Failure
 
    Example:
- 		Send	e0 88 00 68		(Disable)
 
- 		return	e0 01 e1 		(successful)
+   Send	        e0 88 00 68		(Disable)
+
+   return	e0 01 e1 		(successful)
 
 10. Set the subdivision interpolation function（Same as the " MPlyer " option on screen）
 
