@@ -627,7 +627,7 @@
 
    For example:
 
-   Send "e0 a5 02 58 df"    (MaxT = 0x258)
+   Send "e0 a5 02 58 df"    (MaxT = 0x80)
    
    return "e0 01 e1"     (successful)
 
