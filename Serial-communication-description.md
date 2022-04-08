@@ -386,7 +386,9 @@
 
     Command18 : e0 8b xx tCHK
    
-    xx : 00-e0; 
+    xx :
+
+    00-e0; 
 
     01-e1;
 
