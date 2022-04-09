@@ -140,7 +140,7 @@
 
 9. Protect :Set the blocked protection function.
 
-   (Default: Enable)
+   (Default: Disable)
 
    Attention：After this option is enabled, if the driver board detects motor shaft blocking, it will disable the motor automatically and the screen will show“Wrong Protect Enter..”.
 
