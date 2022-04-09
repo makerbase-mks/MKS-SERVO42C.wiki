@@ -682,11 +682,11 @@
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/image3/vel%20V1.1.png)
 
-   The speed calculation formula is:
+   The speed(Vrpm) calculation formula is:
 
-   Vrpm = (speed × 3000)/(Mstep × 200)   1.8°motor
+   Vrpm = (speed × 3000)/(Mstep × 200)(RPM)   1.8°motor
    
-   Vrpm = (speed × 3000)/(Mstep × 400)   0.9°motor
+   Vrpm = (speed × 3000)/(Mstep × 400)(RPM)   0.9°motor
 
    (Mstep is set by command8 or by the screen menu)
 
