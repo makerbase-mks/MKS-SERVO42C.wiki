@@ -1,7 +1,7 @@
 # Applicable to MKS-SERVO42C-V1.1
 # Configure the motor
 
-1. Select “CR_UART”mode in the menu,as shown below.
+1. In the SERVO42C menu settings, enable the serial port direct control function.
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Select%20CR_UART%20mode.png)
 
