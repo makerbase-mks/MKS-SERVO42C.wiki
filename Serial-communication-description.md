@@ -773,11 +773,15 @@ appropriate PID parameters.
 
    For example:
 
-   Step1:Send 		e0 f6 10 e6
+   Step1:
+
+   Send 		e0 f6 10 e6
 		
    return		e0 01 e1
 	
-   Step2:Send 		e0 ff c8 a7
+   Step2:
+
+   Send 		e0 ff c8 a7
 				
    return	        e0 01 e1 		
 
