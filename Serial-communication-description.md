@@ -164,9 +164,9 @@
    
    For example:
 
-   Send "e0 82 02 62"   (CR_vFOC)
+   Send    e0 82 02 62  (CR_vFOC)
    
-   return "e0 01 e1"    (successful)
+   return  e0 01 e1    (successful)
 
 4. Set the current gear （Same as the " Ma " option on screen）
 
@@ -453,7 +453,7 @@
 
    For example:
 
-   Send "e0 91 00 71"    (DirMode)
+   Send "e0 91 00 71"    
    
    return "e0 01 e1"     (successful)
 
@@ -627,7 +627,7 @@
 
    For example:
 
-   Send "e0 a5 02 58 df"    (MaxT = 0x80)
+   Send "e0 a5 02 58 df"    (MaxT = 0x258)
    
    return "e0 01 e1"     (successful)
 
