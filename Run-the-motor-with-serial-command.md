@@ -5,7 +5,7 @@
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Select%20CR_UART%20mode.png)
 
-2. Configure the baudrate, as shown below.
+2. Configure the baudrate to 38400, as shown below.
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20baudrate.png)
 
