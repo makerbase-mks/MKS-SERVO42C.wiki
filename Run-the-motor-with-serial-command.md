@@ -15,11 +15,9 @@
 
    Set the Baudrate to 38400, Must be equal to motor baudrate)
 
-   Recv Options: select “HEX”
+   Recv Options: select “HEX”. Tick word wrap
 
-   Send Options: select “HEX”
-
-   Check Automatically send additional as, select the calibration algorithm as CHECKSUM-8.
+   Send Options: select “HEX”.Check Automatically send additional as, select the calibration algorithm as CHECKSUM-8.
 
    As shown below:
 
