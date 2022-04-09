@@ -9,15 +9,11 @@
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20baudrate.png)
 
-3. Configure the serial port ID, as shown below.
+3. Configure the Uart Assistant
 
-   <img src="https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20serial%20ID.png" width="650" height="600" />
+   Select the Channel; 
 
-4. Configure the Uart Assistant
-
-   Select the Channel; (such as COM5)
-
-   Select the Baudrate; (such as 38400, Must be equal to motor baudrate)
+   Set the Baudrate to 38400, Must be equal to motor baudrate)
 
    Recv Options: select “HEX”
 
@@ -31,7 +27,7 @@
 
 # Read the angle of the motor shaft
    
-  Send 	E0 36 16
+  Send 	e0 36(e0 36 16 after additional calibration bits), read the real-time position of the closed-loop motor
  
   return E0 FF FF F0 07 D5
 
@@ -40,7 +36,7 @@
   ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/image3/uart-e0%2036%2016.png)
 
 # Run the motor forward/reverse
-   Send e0 f6 10 e6
+   Send e0 f6 10 (e0 f6 10 e6 after additional calibration bits)
    
    return E0 01 E1
    
@@ -50,7 +46,7 @@
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/MKS-SERVO42C-V1.1/image/image3/uart-e0-f6-10-e6.png)
 
-   Send e0 f6 90 66
+   Send e0 f6 90 (e0 f6 90 66 after additional calibration bits)
 
    return E0 01 E1
 
