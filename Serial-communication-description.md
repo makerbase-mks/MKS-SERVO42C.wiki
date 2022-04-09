@@ -164,9 +164,9 @@
    
    For example:
 
-   Send    e0 82 02 62  (CR_vFOC)
+   Send    "e0 82 01 63"    (CR_vFOC)
    
-   return  e0 01 e1    (successful)
+   return  "e0 01 e1"       (successful)
 
 4. Set the current gear （Same as the " Ma " option on screen）
 
@@ -435,7 +435,7 @@
    
    For example:
 
-   Send "e0 90 01 69"    (DirMode)
+   Send "e0 90 01 71"    (DirMode)
    
    return "e0 01 e1"     (successful)
 
@@ -573,8 +573,6 @@
 
    (Default 0x650).
 
-   Improper setting of PID parameters, the motor may vibrate, please set the parameters carefully! ! !
-
    Return e0 , result (uint8_t), rCHK.
 
    result:
@@ -588,6 +586,9 @@
    Send "e0 a3 02 50 d5"    (Kd = 0x250)
    
    return "e0 01 e1"     (successful)
+
+   Important note: Changing the PID parameters may cause the motor to vibrate, please set the
+appropriate PID parameters.
 
 4. Set the acceleration (ACC) parameter
 
@@ -772,11 +773,11 @@
 
    For example:
 
-   Send 		e0 f6 10 e6
+   Step1:Send 		e0 f6 10 e6
 		
    return		e0 01 e1
 	
-   Send 		e0 ff c8 a7
+   Step2:Send 		e0 ff c8 a7
 				
    return	        e0 01 e1 		
 
