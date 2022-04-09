@@ -23,7 +23,7 @@
 
    ![](https://github.com/makerbase-mks/MKS-SERVO42C/blob/main/image/image3/Configure%20Uart%20Assistant.png)
 
-# Read the angle of the motor shaft
+# Read the real-time position of the closed-loop motor
    
   Send 	e0 36(e0 36 16 after additional calibration bits), read the real-time position of the closed-loop motor
  
