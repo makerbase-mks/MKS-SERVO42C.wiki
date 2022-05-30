@@ -685,9 +685,9 @@ appropriate PID parameters.
 
    The speed(Vrpm) calculation formula is:
 
-   Vrpm = (speed × 3000)/(Mstep × 200)(RPM)   1.8°motor
+   Vrpm = (speed × 30000)/(Mstep × 200)(RPM)   1.8°motor
    
-   Vrpm = (speed × 3000)/(Mstep × 400)(RPM)   0.9°motor
+   Vrpm = (speed × 30000)/(Mstep × 400)(RPM)   0.9°motor
 
    (Mstep is set by command8 or by the screen menu)
 
@@ -695,7 +695,7 @@ appropriate PID parameters.
 
    1.8 degree motor, Mstep = 150, Speed=1
 
-   Vrpm = (1 × 3000)/(150 × 200) = 1
+   Vrpm = (1 × 30000)/(150 × 200) = 1
 
    Part of the speed is as follows:
 
